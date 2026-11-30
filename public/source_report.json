@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:55:36",
+  "generated_at": "2026-11-30T02:25:31",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,17 +34,17 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 207,
-      "passed": 0,
-      "active": 0
-    },
-    "naukri": {
-      "leads": 153,
+      "leads": 178,
       "passed": 0,
       "active": 0
     },
     "official-page": {
-      "leads": 153,
+      "leads": 170,
+      "passed": 0,
+      "active": 0
+    },
+    "naukri": {
+      "leads": 102,
       "passed": 0,
       "active": 0
     },
@@ -59,12 +59,12 @@
       "active": 0
     },
     "google-news": {
-      "leads": 9,
+      "leads": 6,
       "passed": 0,
       "active": 0
     },
     "indeed": {
-      "leads": 8,
+      "leads": 5,
       "passed": 0,
       "active": 0
     },
@@ -85,7 +85,7 @@
     }
   },
   "totals": {
-    "leads": 574,
+    "leads": 505,
     "passed": 0,
     "active": 0
   }
