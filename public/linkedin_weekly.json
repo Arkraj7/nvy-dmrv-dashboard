@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:15:22+05:30",
-  "week_of": "2026-12-01",
+  "generated_at": "2026-12-02T08:15:41+05:30",
+  "week_of": "2026-12-02",
   "window_days": 7,
   "india_window": "last 7 day(s)",
   "global_window": "last 7 day(s)",
@@ -17,6 +17,30 @@
     {
       "position": 1,
       "registry": "global",
+      "id": "manager-state-clean-energy-policy-world-resources-institute",
+      "title": "Manager, State Clean Energy Policy",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Washington",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 48.0,
+      "url": "https://www.urbanforestpark.com/jobs/manager-state-clean-energy-policy-world-resources-institute"
+    },
+    {
+      "position": 2,
+      "registry": "global",
+      "id": "forest-and-land-fire-prevention-policy-accelerator-lead-worl",
+      "title": "Forest and Land Fire Prevention Policy Accelerator Lead",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Jakarta",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 48.0,
+      "url": "https://www.urbanforestpark.com/jobs/forest-and-land-fire-prevention-policy-accelerator-lead-worl"
+    },
+    {
+      "position": 3,
+      "registry": "global",
       "id": "project-manager-international-union-for-conservation-of-natu",
       "title": "Project Manager",
       "organization": "International Union for Conservation of Nature (IUCN)",
@@ -27,7 +51,7 @@
       "url": "https://www.urbanforestpark.com/jobs/project-manager-international-union-for-conservation-of-natu"
     },
     {
-      "position": 2,
+      "position": 4,
       "registry": "global",
       "id": "project-assistant-international-union-for-conservation-of-na",
       "title": "Project Assistant",
@@ -39,7 +63,7 @@
       "url": "https://www.urbanforestpark.com/jobs/project-assistant-international-union-for-conservation-of-na"
     },
     {
-      "position": 3,
+      "position": 5,
       "registry": "global",
       "id": "programme-officer-international-union-for-conservation-of-na",
       "title": "Programme Officer",
@@ -51,7 +75,7 @@
       "url": "https://www.urbanforestpark.com/jobs/programme-officer-international-union-for-conservation-of-na"
     },
     {
-      "position": 4,
+      "position": 6,
       "registry": "global",
       "id": "programme-associate-international-union-for-conservation-of",
       "title": "Programme Associate",
@@ -61,30 +85,6 @@
       "opportunity_kind": "Job / Career",
       "score": 48.0,
       "url": "https://www.urbanforestpark.com/jobs/programme-associate-international-union-for-conservation-of"
-    },
-    {
-      "position": 5,
-      "registry": "global",
-      "id": "manager-clean-energy-community-programs-world-resources-inst",
-      "title": "Manager, Clean Energy Community Programs",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Washington",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/manager-clean-energy-community-programs-world-resources-inst"
-    },
-    {
-      "position": 6,
-      "registry": "global",
-      "id": "coordinador-senior-de-proyecto-world-resources-institute-wri",
-      "title": "Coordinador senior de proyecto",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Bogota",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/coordinador-senior-de-proyecto-world-resources-institute-wri"
     },
     {
       "position": 7,
@@ -100,30 +100,6 @@
     },
     {
       "position": 8,
-      "registry": "india",
-      "id": "phd-renewable-energy-amrita-vishwa-vidyapeetham",
-      "title": "PhD Position in Renewable Energy and Sustainable Thermal Technologies",
-      "organization": "Amrita Vishwa Vidyapeetham",
-      "location": "Chennai, Tamil Nadu",
-      "position_type": "PhD / Doctoral Fellowship",
-      "opportunity_kind": "Scholarship",
-      "score": 34.0,
-      "url": "https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham"
-    },
-    {
-      "position": 9,
-      "registry": "global",
-      "id": "geospatial-data-scientist-intern-urban-heat-world-resources",
-      "title": "Geospatial Data Scientist Intern – Urban Heat",
-      "organization": "World Resources Institute (WRI)",
-      "location": "The Hague",
-      "position_type": "Fellowship / Internship",
-      "opportunity_kind": "Internship",
-      "score": 33.0,
-      "url": "https://www.urbanforestpark.com/jobs/geospatial-data-scientist-intern-urban-heat-world-resources"
-    },
-    {
-      "position": 10,
       "registry": "global",
       "id": "eu-funding-and-engagement-intern-world-resources-institute-w",
       "title": "EU Funding and Engagement Intern",
@@ -133,7 +109,31 @@
       "opportunity_kind": "Grant / Funding",
       "score": 28.0,
       "url": "https://www.urbanforestpark.com/jobs/eu-funding-and-engagement-intern-world-resources-institute-w"
+    },
+    {
+      "position": 9,
+      "registry": "india",
+      "id": "phd-renewable-energy-amrita-vishwa-vidyapeetham",
+      "title": "PhD Position in Renewable Energy and Sustainable Thermal Technologies",
+      "organization": "Amrita Vishwa Vidyapeetham",
+      "location": "Chennai, Tamil Nadu",
+      "position_type": "PhD / Doctoral Fellowship",
+      "opportunity_kind": "Scholarship",
+      "score": 26.0,
+      "url": "https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham"
+    },
+    {
+      "position": 10,
+      "registry": "global",
+      "id": "geospatial-data-scientist-intern-urban-heat-world-resources",
+      "title": "Geospatial Data Scientist Intern – Urban Heat",
+      "organization": "World Resources Institute (WRI)",
+      "location": "The Hague",
+      "position_type": "Fellowship / Internship",
+      "opportunity_kind": "Internship",
+      "score": 25.0,
+      "url": "https://www.urbanforestpark.com/jobs/geospatial-data-scientist-intern-urban-heat-world-resources"
     }
   ],
-  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Project Manager — International Union for Conservation of Nature (IUCN) (Cambodia Country Office Phnom Penh Cambodia | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-manager-international-union-for-conservation-of-natu\n\n2. [GLOBAL] Project Assistant — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Project Associate / Research Associate)\nhttps://www.urbanforestpark.com/jobs/project-assistant-international-union-for-conservation-of-na\n\n3. [GLOBAL] Programme Officer — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-officer-international-union-for-conservation-of-na\n\n4. [GLOBAL] Programme Associate — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-associate-international-union-for-conservation-of\n\n5. [GLOBAL] Manager, Clean Energy Community Programs — World Resources Institute (WRI) (Washington | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/manager-clean-energy-community-programs-world-resources-inst\n\n6. [GLOBAL] Coordinador senior de proyecto — World Resources Institute (WRI) (Bogota | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/coordinador-senior-de-proyecto-world-resources-institute-wri\n\n7. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\n8. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n9. [GLOBAL] Geospatial Data Scientist Intern – Urban Heat — World Resources Institute (WRI) (The Hague | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/geospatial-data-scientist-intern-urban-heat-world-resources\n\n10. [GLOBAL] EU Funding and Engagement Intern — World Resources Institute (WRI) (The Hague | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/eu-funding-and-engagement-intern-world-resources-institute-w\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Manager, State Clean Energy Policy — World Resources Institute (WRI) (Washington | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/manager-state-clean-energy-policy-world-resources-institute\n\n2. [GLOBAL] Forest and Land Fire Prevention Policy Accelerator Lead — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/forest-and-land-fire-prevention-policy-accelerator-lead-worl\n\n3. [GLOBAL] Project Manager — International Union for Conservation of Nature (IUCN) (Cambodia Country Office Phnom Penh Cambodia | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-manager-international-union-for-conservation-of-natu\n\n4. [GLOBAL] Project Assistant — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Project Associate / Research Associate)\nhttps://www.urbanforestpark.com/jobs/project-assistant-international-union-for-conservation-of-na\n\n5. [GLOBAL] Programme Officer — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-officer-international-union-for-conservation-of-na\n\n6. [GLOBAL] Programme Associate — International Union for Conservation of Nature (IUCN) (Nepal Country Office Kathmandu Nepal | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-associate-international-union-for-conservation-of\n\n7. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\n8. [GLOBAL] EU Funding and Engagement Intern — World Resources Institute (WRI) (The Hague | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/eu-funding-and-engagement-intern-world-resources-institute-w\n\n9. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n10. [GLOBAL] Geospatial Data Scientist Intern – Urban Heat — World Resources Institute (WRI) (The Hague | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/geospatial-data-scientist-intern-urban-heat-world-resources\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
