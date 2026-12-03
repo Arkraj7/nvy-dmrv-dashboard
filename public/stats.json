@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-02T08:15:41+05:30",
-  "last_updated_ist": "2026-12-02T08:15:41+05:30",
-  "last_pipeline_run_date_ist": "2026-12-02",
-  "active_open_jobs": 197,
+  "last_updated": "2026-12-03T07:55:42+05:30",
+  "last_updated_ist": "2026-12-03T07:55:42+05:30",
+  "last_pipeline_run_date_ist": "2026-12-03",
+  "active_open_jobs": 192,
   "opened_this_week": 2,
-  "passed_this_week": 22,
-  "total_archived_jobs": 224,
+  "passed_this_week": 26,
+  "total_archived_jobs": 229,
   "total_historical_indexed": 421,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
   "by_category": {
     "Internships & Student Traineeships": {
-      "active": 10,
-      "archived": 6
+      "active": 9,
+      "archived": 7
     },
     "Academic, JRF, SRF & PhD Positions": {
       "active": 7,
       "archived": 22
     },
     "ESG, Carbon Markets & Corporate Sustainability": {
-      "active": 87,
-      "archived": 78
+      "active": 86,
+      "archived": 79
     },
     "GIS, Remote Sensing & Earth Observation": {
       "active": 17,
       "archived": 22
     },
     "Research Associate & Project Staff (Contractual)": {
-      "active": 11,
-      "archived": 26
+      "active": 10,
+      "archived": 27
     },
     "Fellowships & Leadership Programs": {
       "active": 4,
       "archived": 6
     },
     "Climate Policy, Think-Tanks & Fellowships": {
-      "active": 32,
-      "archived": 24
+      "active": 30,
+      "archived": 26
     },
     "Renewable Energy & Clean Tech": {
       "active": 13,
@@ -77,9 +77,9 @@
   },
   "by_state": {
     "Maharashtra": 51,
-    "Delhi": 35,
+    "Delhi": 33,
     "Karnataka": 24,
-    "Haryana": 11,
+    "Haryana": 10,
     "Uttar Pradesh": 10,
     "Gujarat": 9,
     "Telangana": 8,
@@ -87,7 +87,6 @@
     "West Bengal": 5,
     "Kerala": 3,
     "Rajasthan": 3,
-    "Global / Remote": 2,
     "Uttarakhand": 2,
     "Assam": 1,
     "Chandigarh": 1,
@@ -97,25 +96,25 @@
     "Odisha": 1,
     "Sikkim / West Bengal": 1
   },
-  "active_global_jobs": 117,
+  "active_global_jobs": 115,
   "active_global_portals": 12,
-  "total_global_records": 129,
-  "total_archived_global_jobs": 185,
+  "total_global_records": 127,
+  "total_archived_global_jobs": 189,
   "global_jobs_by_region": {
-    "North America": 10,
-    "Asia-Pacific": 15,
-    "Europe": 30,
-    "Latin America": 4,
-    "Global / Remote": 46,
     "Africa & Middle East": 10,
+    "Asia-Pacific": 14,
+    "Europe": 30,
+    "Global / Remote": 45,
+    "Latin America": 4,
+    "North America": 10,
     "UN / Multilateral": 2
   },
   "global_jobs_by_kind": {
-    "Job / Career": 80,
-    "Internship": 7,
-    "Grant / Funding": 9,
-    "Scholarship": 6,
+    "Competition / Award": 4,
     "Fellowship": 11,
-    "Competition / Award": 4
+    "Grant / Funding": 9,
+    "Internship": 7,
+    "Job / Career": 78,
+    "Scholarship": 6
   }
 }
