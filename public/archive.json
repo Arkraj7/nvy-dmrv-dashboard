@@ -12398,5 +12398,67 @@
       "checked_at": "2026-10-20T10:19:57.982215+00:00",
       "platform": ""
     }
+  },
+  {
+    "id": "agm-civil-project-development-renew-gurugram",
+    "date_added": "2026-11-22",
+    "clean_title": "Assistant General Manager - Civil Project Development (Hydro PSP)",
+    "title_hi": "सहायक महाप्रबंधक - सिविल परियोजना विकास (Hydro PSP)",
+    "organization": "ReNew",
+    "state": "Delhi NCR",
+    "city": "Gurugram",
+    "category": "ESG, Carbon Markets & Corporate Sustainability",
+    "experience_level": "Senior",
+    "position_type": "Full-Time Corporate / NGO",
+    "opportunity_kind": "Job / Career",
+    "deadline_or_window": "Rolling / Open",
+    "region": "",
+    "country": "",
+    "qualification_summary": "Bachelor's / Master's degree in the relevant discipline or equivalent experience",
+    "compensation_or_fellowship": "Not disclosed - see official portal",
+    "role_summary": "This role oversees project development and PMO functions for a 5 GW Pumped Storage Project portfolio. You will serve as the primary liaison with state authorities to secure environmental, forest, and water-related clearances. The position demands high-level coordination to accelerate project milestones and ensure timely Final Investment Decision delivery across major hydro infrastructure sites.",
+    "summary_hi": "ReNew द्वारा Delhi NCR हेतु 5 GW Pumped Storage Project पोर्टफोलियो के परियोजना विकास और PMO कार्यों के पर्यवेक्षण के लिए सहायक महाप्रबंधक पद पर भर्ती की जा रही है। इस पद के लिए संबंधित विषय में स्नातक या स्नातकोत्तर डिग्री अथवा समकक्ष अनुभव आवश्यक है, जिसके अंतर्गत पर्यावरण, वन और जल संबंधी स्वीकृतियां प्राप्त करने के लिए राज्य प्राधिकरणों से समन्वय स्थापित करना होगा।",
+    "key_responsibilities": [
+      "Interface with state departments for forest, environment, and water clearances.",
+      "Drive end-to-end liaisoning to secure project permits and approvals.",
+      "Identify and resolve critical path bottlenecks in technical and environmental processes.",
+      "Coordinate between internal engineering, legal, and site teams to ensure FID milestones.",
+      "Manage relationships with external consultants and regulatory stakeholders."
+    ],
+    "must_have_skills": [],
+    "application_tip": "Highlight your specific experience in securing environmental and forest clearances for large-scale hydro or infrastructure projects. Emphasize your track record of navigating state-level regulatory frameworks and managing complex stakeholder relationships.",
+    "apply_url": "https://careers.renew.com/job/Gurgaon-Assistant-General-Manager-Civil-Project-Development-%28Hydro-PSP%29-HR/59902144/",
+    "org_website": "https://renew.com",
+    "org_domain": "renew.com",
+    "source_portal": "Official Organisation Website",
+    "entry_type": "posting",
+    "status": "archived",
+    "verification": {
+      "verified_at": "2026-11-30T02:04:44.922591+00:00",
+      "final_url": "https://careers.renew.com/job/Gurgaon-Assistant-General-Manager-Civil-Project-Development-%28Hydro-PSP%29-HR/59902144/",
+      "final_host": "careers.renew.com",
+      "http_status": 200,
+      "content_hash": "8ac75c8d7c7e83ad21f85ca172cfe104",
+      "entry_type": "posting",
+      "host_class": "unknown_host",
+      "reason_code": "OK",
+      "platform": "",
+      "verifier": "verify_link_v2"
+    },
+    "link_policy": {
+      "policy_version": 2,
+      "reason_code": "OK",
+      "checked_at": "2026-11-22T01:52:24.664304+00:00"
+    },
+    "reverify_after": "2026-12-07",
+    "valid_through": "2026-12-22",
+    "last_link_check": {
+      "checked_at": "2026-12-03T20:38:01Z",
+      "reason_code": "DEAD_LINK",
+      "http_status": 200,
+      "consecutive_failures": 3
+    },
+    "date_archived": "2026-12-03",
+    "archive_reason": "dead_page"
   }
 ]

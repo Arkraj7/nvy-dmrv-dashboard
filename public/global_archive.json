@@ -10705,5 +10705,71 @@
       "reason_code": "DEAD_LINK",
       "archived_at": "2026-10-20"
     }
+  },
+  {
+    "clean_title": "Climate Intervention Environmental Impact Fund - Round 6",
+    "organization": "Climate Intervention Environmental Impact Fund (CIEIF)",
+    "city": "Africa",
+    "state": "",
+    "country": "Global",
+    "region": "Africa & Middle East",
+    "category": "Grants & Research Funding",
+    "position_type": "Young Professional / Consultant (Contractual)",
+    "opportunity_kind": "Grant / Funding",
+    "experience_level": "Mid-Senior (3-6 Years)",
+    "employment_type": "OTHER",
+    "deadline_or_window": "Apply by 1 Dec 2026",
+    "valid_through": "2026-12-07",
+    "qualification_summary": "African climate innovators and research organisations. Eligible technologies include biochar, enhanced rock weathering, methane removal, marine carbon dioxide removal and other climate-intervention technologies.",
+    "compensation_or_fellowship": "Three grants of USD 75,000 each, disbursed in stages linked to milestones",
+    "role_summary": "CIEIF Round 6 funds environmental impact assessments, predictive impact modelling and stakeholder engagement for emerging climate intervention technologies.",
+    "key_responsibilities": [
+      "Environmental impact assessment",
+      "Predictive impact modelling",
+      "Stakeholder engagement"
+    ],
+    "must_have_skills": [
+      "Climate intervention",
+      "Impact assessment",
+      "Modelling",
+      "Stakeholder engagement"
+    ],
+    "application_tip": "Find details and apply via the official call page before 1 December 2026.",
+    "apply_url": "https://menterprise.africa/opportunities/climate-intervention-environmental-impact-fund-2026/",
+    "org_website": "https://menterprise.africa",
+    "org_domain": "menterprise.africa",
+    "source_portal": "LinkedIn post (Menterprise Africa)",
+    "entry_type": "award_portal",
+    "status": "archived",
+    "global": true,
+    "evergreen": false,
+    "date_added": "2026-11-07",
+    "date_posted": "2026-11-07",
+    "title_hi": "",
+    "summary_hi": "",
+    "academic_meta": {},
+    "selection_process": "",
+    "reverify_after": "2026-11-22",
+    "verification": {
+      "verified_at": "2026-11-30T02:07:07.577932+00:00",
+      "final_url": "https://menterprise.africa/opportunities/climate-intervention-environmental-impact-fund-2026/",
+      "final_host": "menterprise.africa",
+      "http_status": 200,
+      "content_hash": "bbd15b0082a2cd884e3b0eb22ab36c6c",
+      "entry_type": "award_portal",
+      "host_class": "unknown_host",
+      "reason_code": "OK",
+      "platform": "",
+      "verifier": "verify_link_v2"
+    },
+    "id": "cieif-climate-intervention-grants-2026",
+    "last_link_check": {
+      "checked_at": "2026-12-03T20:39:46Z",
+      "reason_code": "DEAD_LINK",
+      "http_status": 200,
+      "consecutive_failures": 3
+    },
+    "date_archived": "2026-12-03",
+    "archive_reason": "dead_page"
   }
 ]
