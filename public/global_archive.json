@@ -11356,5 +11356,70 @@
       "reason_code": "DEAD_LINK",
       "archived_at": "2026-10-20"
     }
+  },
+  {
+    "clean_title": "Climate and Biodiversity Seed Fund 2027",
+    "organization": "Leiden-Delft-Erasmus (LDE) Universities",
+    "city": "Netherlands",
+    "state": "",
+    "country": "Netherlands",
+    "region": "Europe",
+    "category": "Grants & Research Funding",
+    "position_type": "Fellowship / Internship",
+    "opportunity_kind": "Grant / Funding",
+    "experience_level": "Early-Career (0-3 Years)",
+    "employment_type": "OTHER",
+    "deadline_or_window": "Apply by 11 Dec 2026",
+    "valid_through": "2026-12-07",
+    "qualification_summary": "Interdisciplinary projects bringing together researchers, educators and societal partners across at least two LDE universities. Early-career researcher participation required.",
+    "compensation_or_fellowship": "Research grants of up to EUR 15,000 per project",
+    "role_summary": "The LDE Climate and Biodiversity Seed Fund 2027 supports practical, interdisciplinary climate and biodiversity research and education activities with potential for future development.",
+    "key_responsibilities": [
+      "Interdisciplinary research",
+      "Education activities",
+      "Societal partnership"
+    ],
+    "must_have_skills": [
+      "Climate research",
+      "Biodiversity",
+      "Interdisciplinary collaboration"
+    ],
+    "application_tip": "Apply via the official call page before 11 December 2026.",
+    "apply_url": "https://yuthaxis.com/2026/11/01/climate-and-biodiversity-seed-fund-2027/",
+    "org_website": "https://www.universiteitleiden.nl",
+    "org_domain": "universiteitleiden.nl",
+    "source_portal": "LinkedIn post (Hybrid and Remote Working)",
+    "entry_type": "award_portal",
+    "status": "archived",
+    "global": true,
+    "evergreen": false,
+    "date_added": "2026-11-07",
+    "date_posted": "2026-11-07",
+    "title_hi": "",
+    "summary_hi": "",
+    "academic_meta": {},
+    "selection_process": "",
+    "reverify_after": "2026-11-22",
+    "verification": {
+      "verified_at": "2026-12-01T09:31:53.878583+00:00",
+      "final_url": "https://yuthaxis.com/2026/11/01/climate-and-biodiversity-seed-fund-2027/",
+      "final_host": "yuthaxis.com",
+      "http_status": 200,
+      "content_hash": "88b1ecbf2297e6411ba06fbe1574c687",
+      "entry_type": "award_portal",
+      "host_class": "unknown_host",
+      "reason_code": "OK",
+      "platform": "",
+      "verifier": "verify_link_v2"
+    },
+    "id": "leiden-delft-seed-fund-2027",
+    "last_link_check": {
+      "checked_at": "2026-12-05T02:35:17Z",
+      "reason_code": "DEAD_LINK",
+      "http_status": 404,
+      "consecutive_failures": 3
+    },
+    "date_archived": "2026-12-05",
+    "archive_reason": "dead_page"
   }
 ]
