@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-06T06:45:17+05:30",
-  "last_updated_ist": "2026-12-06T06:45:17+05:30",
-  "last_pipeline_run_date_ist": "2026-12-06",
-  "active_open_jobs": 167,
+  "last_updated": "2026-12-07T07:12:14+05:30",
+  "last_updated_ist": "2026-12-07T07:12:14+05:30",
+  "last_pipeline_run_date_ist": "2026-12-07",
+  "active_open_jobs": 163,
   "opened_this_week": 2,
-  "passed_this_week": 36,
-  "total_archived_jobs": 255,
+  "passed_this_week": 37,
+  "total_archived_jobs": 259,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
   "by_category": {
     "ESG, Carbon Markets & Corporate Sustainability": {
-      "active": 76,
-      "archived": 90
+      "active": 74,
+      "archived": 92
     },
     "Internships & Student Traineeships": {
       "active": 8,
@@ -31,12 +31,12 @@
       "archived": 28
     },
     "Fellowships & Leadership Programs": {
-      "active": 4,
-      "archived": 6
+      "active": 3,
+      "archived": 7
     },
     "Climate Policy, Think-Tanks & Fellowships": {
-      "active": 24,
-      "archived": 32
+      "active": 23,
+      "archived": 33
     },
     "Renewable Energy & Clean Tech": {
       "active": 13,
@@ -78,11 +78,11 @@
   "by_state": {
     "Maharashtra": 51,
     "Karnataka": 23,
-    "Delhi": 21,
+    "Delhi": 19,
     "Uttar Pradesh": 10,
     "Telangana": 8,
-    "Haryana": 7,
     "Gujarat": 6,
+    "Haryana": 6,
     "Tamil Nadu": 5,
     "West Bengal": 5,
     "Kerala": 3,
@@ -94,25 +94,25 @@
     "Odisha": 1,
     "Sikkim / West Bengal": 1
   },
-  "active_global_jobs": 107,
+  "active_global_jobs": 96,
   "active_global_portals": 12,
-  "total_global_records": 119,
-  "total_archived_global_jobs": 208,
+  "total_global_records": 108,
+  "total_archived_global_jobs": 220,
   "global_jobs_by_region": {
-    "Asia-Pacific": 18,
     "Africa & Middle East": 9,
-    "UN / Multilateral": 4,
-    "Global / Remote": 36,
+    "Asia-Pacific": 16,
+    "Europe": 24,
+    "Global / Remote": 32,
     "Latin America": 3,
     "North America": 9,
-    "Europe": 28
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 76,
-    "Internship": 6,
-    "Grant / Funding": 7,
-    "Scholarship": 6,
-    "Fellowship": 9,
-    "Competition / Award": 3
+    "Competition / Award": 3,
+    "Fellowship": 7,
+    "Grant / Funding": 8,
+    "Internship": 5,
+    "Job / Career": 67,
+    "Scholarship": 6
   }
 }
