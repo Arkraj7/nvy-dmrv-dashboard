@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T06:45:16+05:30",
-  "week_of": "2026-12-06",
+  "generated_at": "2026-12-07T07:12:17+05:30",
+  "week_of": "2026-12-07",
   "window_days": 7,
   "india_window": "last 7 day(s)",
   "global_window": "last 7 day(s)",
@@ -29,6 +29,18 @@
     {
       "position": 2,
       "registry": "global",
+      "id": "consultant-for-technical-review-of-iki-large-grants-2026-pro",
+      "title": "Consultant for Technical Review of IKI Large Grants 2026 Project Outlines",
+      "organization": "Welthungerhilfe",
+      "location": "Remote",
+      "position_type": "Young Professional / Consultant (Contractual)",
+      "opportunity_kind": "Grant / Funding",
+      "score": 48.0,
+      "url": "https://www.urbanforestpark.com/jobs/consultant-for-technical-review-of-iki-large-grants-2026-pro"
+    },
+    {
+      "position": 3,
+      "registry": "global",
       "id": "regional-programme-manager-nature-based-solutions-nbs-hub-na",
       "title": "Regional Programme Manager, Nature Based Solutions (NbS) Hub,Nairobi",
       "organization": "International Union for Conservation of Nature (IUCN)",
@@ -39,67 +51,7 @@
       "url": "https://www.urbanforestpark.com/jobs/regional-programme-manager-nature-based-solutions-nbs-hub-na"
     },
     {
-      "position": 3,
-      "registry": "global",
-      "id": "project-operations-specialist-world-resources-institute-wri",
-      "title": "Project Operations Specialist",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Jakarta",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/project-operations-specialist-world-resources-institute-wri"
-    },
-    {
       "position": 4,
-      "registry": "global",
-      "id": "project-manager-cmda-international-union-for-conservation-of",
-      "title": "Project Manager - CMDA",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Vietnam Project Coordination Office Ho Chi Minh Viet Nam",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/project-manager-cmda-international-union-for-conservation-of"
-    },
-    {
-      "position": 5,
-      "registry": "global",
-      "id": "gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in",
-      "title": "Gerente de Alianzas Estratégicas y Fondeo",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Bogota",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in"
-    },
-    {
-      "position": 6,
-      "registry": "global",
-      "id": "black-carbon-analyst-world-resources-institute-wri",
-      "title": "Black Carbon Analyst",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Jakarta",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/black-carbon-analyst-world-resources-institute-wri"
-    },
-    {
-      "position": 7,
-      "registry": "global",
-      "id": "assistant-e-technique-amp-et-animation-r-seau-srampac-intern",
-      "title": "Assistant(e) technique, AMP et animation réseau - SRAMPAC",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Bureau Programme du Cameroun Yaoundé Cameroun",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/assistant-e-technique-amp-et-animation-r-seau-srampac-intern"
-    },
-    {
-      "position": 8,
       "registry": "global",
       "id": "community-development-assistant-for-agroforestry-and-ecotour",
       "title": "Community Development Assistant for Agroforestry and Ecotourism (Lima Puluh Kota, West Sumatra)",
@@ -109,6 +61,54 @@
       "opportunity_kind": "Job / Career",
       "score": 44.0,
       "url": "https://www.urbanforestpark.com/jobs/community-development-assistant-for-agroforestry-and-ecotour"
+    },
+    {
+      "position": 5,
+      "registry": "global",
+      "id": "operations-director-china-world-resources-institute-wri",
+      "title": "Operations Director China",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Beijing",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 42.0,
+      "url": "https://www.urbanforestpark.com/jobs/operations-director-china-world-resources-institute-wri"
+    },
+    {
+      "position": 6,
+      "registry": "global",
+      "id": "project-operations-specialist-world-resources-institute-wri",
+      "title": "Project Operations Specialist",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Jakarta",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 40.0,
+      "url": "https://www.urbanforestpark.com/jobs/project-operations-specialist-world-resources-institute-wri"
+    },
+    {
+      "position": 7,
+      "registry": "global",
+      "id": "project-manager-cmda-international-union-for-conservation-of",
+      "title": "Project Manager - CMDA",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "location": "Vietnam Project Coordination Office Ho Chi Minh Viet Nam",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 40.0,
+      "url": "https://www.urbanforestpark.com/jobs/project-manager-cmda-international-union-for-conservation-of"
+    },
+    {
+      "position": 8,
+      "registry": "global",
+      "id": "gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in",
+      "title": "Gerente de Alianzas Estratégicas y Fondeo",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Bogota",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 40.0,
+      "url": "https://www.urbanforestpark.com/jobs/gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in"
     },
     {
       "position": 9,
@@ -135,5 +135,5 @@
       "url": "https://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha"
     }
   ],
-  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Subgrant and Subcontract Officer — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/subgrant-and-subcontract-officer-world-resources-institute-w\n\n2. [GLOBAL] Regional Programme Manager, Nature Based Solutions (NbS) Hub,Nairobi — International Union for Conservation of Nature (IUCN) (Eastern and Southern Africa Regional Office Nairobi Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/regional-programme-manager-nature-based-solutions-nbs-hub-na\n\n3. [GLOBAL] Project Operations Specialist — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-operations-specialist-world-resources-institute-wri\n\n4. [GLOBAL] Project Manager - CMDA — International Union for Conservation of Nature (IUCN) (Vietnam Project Coordination Office Ho Chi Minh Viet Nam | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-manager-cmda-international-union-for-conservation-of\n\n5. [GLOBAL] Gerente de Alianzas Estratégicas y Fondeo — World Resources Institute (WRI) (Bogota | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in\n\n6. [GLOBAL] Black Carbon Analyst — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/black-carbon-analyst-world-resources-institute-wri\n\n7. [GLOBAL] Assistant(e) technique, AMP et animation réseau - SRAMPAC — International Union for Conservation of Nature (IUCN) (Bureau Programme du Cameroun Yaoundé Cameroun | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/assistant-e-technique-amp-et-animation-r-seau-srampac-intern\n\n8. [GLOBAL] Community Development Assistant for Agroforestry and Ecotourism (Lima Puluh Kota, West Sumatra) — World Resources Institute (WRI) (Remote | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/community-development-assistant-for-agroforestry-and-ecotour\n\n9. [INDIA] Annual Financial Auditor (Climate Resilience Project) — Sign of Hope (North and South 24 Parganas, West Bengal | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/annual-audit-sound-of-silence-sign-of-hope\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Subgrant and Subcontract Officer — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/subgrant-and-subcontract-officer-world-resources-institute-w\n\n2. [GLOBAL] Consultant for Technical Review of IKI Large Grants 2026 Project Outlines — Welthungerhilfe (Remote | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/consultant-for-technical-review-of-iki-large-grants-2026-pro\n\n3. [GLOBAL] Regional Programme Manager, Nature Based Solutions (NbS) Hub,Nairobi — International Union for Conservation of Nature (IUCN) (Eastern and Southern Africa Regional Office Nairobi Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/regional-programme-manager-nature-based-solutions-nbs-hub-na\n\n4. [GLOBAL] Community Development Assistant for Agroforestry and Ecotourism (Lima Puluh Kota, West Sumatra) — World Resources Institute (WRI) (Remote | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/community-development-assistant-for-agroforestry-and-ecotour\n\n5. [GLOBAL] Operations Director China — World Resources Institute (WRI) (Beijing | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/operations-director-china-world-resources-institute-wri\n\n6. [GLOBAL] Project Operations Specialist — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-operations-specialist-world-resources-institute-wri\n\n7. [GLOBAL] Project Manager - CMDA — International Union for Conservation of Nature (IUCN) (Vietnam Project Coordination Office Ho Chi Minh Viet Nam | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/project-manager-cmda-international-union-for-conservation-of\n\n8. [GLOBAL] Gerente de Alianzas Estratégicas y Fondeo — World Resources Institute (WRI) (Bogota | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/gerente-de-alianzas-estrat-gicas-y-fondeo-world-resources-in\n\n9. [INDIA] Annual Financial Auditor (Climate Resilience Project) — Sign of Hope (North and South 24 Parganas, West Bengal | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/annual-audit-sound-of-silence-sign-of-hope\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
