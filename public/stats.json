@@ -1,50 +1,50 @@
 {
-  "last_updated": "2026-12-07T07:12:18+05:30",
-  "last_updated_ist": "2026-12-07T07:12:18+05:30",
-  "last_pipeline_run_date_ist": "2026-12-07",
-  "active_open_jobs": 163,
+  "last_updated": "2026-12-08T11:48:53+05:30",
+  "last_updated_ist": "2026-12-08T11:48:53+05:30",
+  "last_pipeline_run_date_ist": "2026-12-08",
+  "active_open_jobs": 157,
   "opened_this_week": 2,
-  "passed_this_week": 37,
-  "total_archived_jobs": 259,
+  "passed_this_week": 42,
+  "total_archived_jobs": 265,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
   "by_category": {
     "ESG, Carbon Markets & Corporate Sustainability": {
-      "active": 74,
-      "archived": 92
+      "active": 73,
+      "archived": 93
     },
     "Internships & Student Traineeships": {
       "active": 8,
       "archived": 8
     },
     "Academic, JRF, SRF & PhD Positions": {
-      "active": 6,
-      "archived": 23
+      "active": 4,
+      "archived": 25
     },
     "GIS, Remote Sensing & Earth Observation": {
       "active": 15,
       "archived": 24
     },
     "Research Associate & Project Staff (Contractual)": {
-      "active": 9,
-      "archived": 28
+      "active": 8,
+      "archived": 29
     },
     "Fellowships & Leadership Programs": {
       "active": 3,
       "archived": 7
     },
     "Climate Policy, Think-Tanks & Fellowships": {
-      "active": 23,
-      "archived": 33
+      "active": 22,
+      "archived": 34
     },
     "Renewable Energy & Clean Tech": {
       "active": 13,
       "archived": 0
     },
     "Forestry, Wildlife & Afforestation": {
-      "active": 10,
-      "archived": 20
+      "active": 9,
+      "archived": 21
     },
     "Conferences, Summits & Events": {
       "active": 1,
@@ -76,43 +76,42 @@
     }
   },
   "by_state": {
-    "Maharashtra": 51,
+    "Maharashtra": 50,
     "Karnataka": 23,
-    "Delhi": 19,
+    "Delhi": 18,
     "Uttar Pradesh": 10,
     "Telangana": 8,
     "Gujarat": 6,
-    "Haryana": 6,
+    "Haryana": 5,
     "Tamil Nadu": 5,
     "West Bengal": 5,
-    "Kerala": 3,
     "Rajasthan": 3,
     "Uttarakhand": 2,
     "Assam": 1,
     "Chandigarh": 1,
     "Chhattisgarh": 1,
+    "Kerala": 1,
     "Odisha": 1,
     "Sikkim / West Bengal": 1
   },
-  "active_global_jobs": 96,
+  "active_global_jobs": 90,
   "active_global_portals": 12,
-  "total_global_records": 108,
-  "total_archived_global_jobs": 220,
+  "total_global_records": 102,
+  "total_archived_global_jobs": 232,
   "global_jobs_by_region": {
-    "Global / Remote": 32,
-    "Asia-Pacific": 16,
-    "Africa & Middle East": 9,
-    "UN / Multilateral": 3,
+    "Africa & Middle East": 8,
+    "Asia-Pacific": 18,
+    "Europe": 25,
+    "Global / Remote": 24,
     "Latin America": 3,
     "North America": 9,
-    "Europe": 24
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Grant / Funding": 8,
-    "Job / Career": 67,
-    "Internship": 5,
-    "Scholarship": 6,
-    "Fellowship": 7,
-    "Competition / Award": 3
+    "Fellowship": 5,
+    "Grant / Funding": 7,
+    "Internship": 4,
+    "Job / Career": 68,
+    "Scholarship": 6
   }
 }
