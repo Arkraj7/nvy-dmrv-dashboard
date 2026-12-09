@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T09:30:27+05:30",
-  "last_updated_ist": "2026-12-09T09:30:27+05:30",
+  "last_updated": "2026-12-09T09:30:54+05:30",
+  "last_updated_ist": "2026-12-09T09:30:54+05:30",
   "last_pipeline_run_date_ist": "2026-12-09",
   "active_open_jobs": 91,
   "opened_this_week": 0,
@@ -91,24 +91,24 @@
     "Uttar Pradesh": 1,
     "Uttarakhand": 1
   },
-  "active_global_jobs": 81,
+  "active_global_jobs": 80,
   "active_global_portals": 12,
-  "total_global_records": 93,
+  "total_global_records": 92,
   "total_archived_global_jobs": 241,
   "global_jobs_by_region": {
     "Africa & Middle East": 9,
     "Asia-Pacific": 17,
-    "Europe": 22,
     "Global / Remote": 20,
+    "UN / Multilateral": 3,
     "Latin America": 3,
     "North America": 6,
-    "UN / Multilateral": 4
+    "Europe": 22
   },
   "global_jobs_by_kind": {
-    "Fellowship": 3,
+    "Job / Career": 63,
     "Grant / Funding": 5,
     "Internship": 4,
-    "Job / Career": 64,
-    "Scholarship": 5
+    "Scholarship": 5,
+    "Fellowship": 3
   }
 }

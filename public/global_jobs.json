@@ -92,13 +92,20 @@
     "org_domain": "iucn.org",
     "source_portal": "Official Organization Website",
     "entry_type": "posting",
-    "status": "active",
+    "status": "quarantined",
     "global": true,
     "evergreen": false,
     "verification": {
       "verified_at": "2026-12-09",
       "method": "official-source-harvest",
       "source": "IUCN"
+    },
+    "status_before_quarantine": "active",
+    "quarantine": {
+      "reason": "seo_job_page",
+      "detail": "title length 77 outside 30-75: 'Na… | Regional Office for Eastern Europe and Central Asia Belgrade Serbia Job'",
+      "date": "2026-12-09",
+      "source": "audit_and_sanitize.py"
     }
   },
   {

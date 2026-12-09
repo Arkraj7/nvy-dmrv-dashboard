@@ -84,7 +84,7 @@
       ],
       "search_intent": "transactional",
       "h1": "Government Forestry, CAMPA, FSI & SPCB Jobs in India 2026",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/gis-remote-sensing-climate-jobs",
@@ -105,7 +105,7 @@
       ],
       "search_intent": "transactional",
       "h1": "GIS, Remote Sensing & Earth Observation Jobs in India 2026",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-carbon-sustainability-jobs",
