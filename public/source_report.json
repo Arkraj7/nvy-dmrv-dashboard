@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:23:37",
+  "generated_at": "2026-12-11T01:47:14",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -33,18 +33,18 @@
   },
   "state_queries": 15,
   "sources": {
+    "linkedin": {
+      "leads": 260,
+      "passed": 0,
+      "active": 0
+    },
     "official-page": {
-      "leads": 171,
+      "leads": 156,
       "passed": 0,
       "active": 0
     },
     "naukri": {
-      "leads": 165,
-      "passed": 0,
-      "active": 0
-    },
-    "linkedin": {
-      "leads": 136,
+      "leads": 40,
       "passed": 0,
       "active": 0
     },
@@ -54,17 +54,17 @@
       "active": 0
     },
     "portal:ceew": {
-      "leads": 17,
-      "passed": 0,
-      "active": 0
-    },
-    "google-news": {
-      "leads": 9,
+      "leads": 18,
       "passed": 0,
       "active": 0
     },
     "indeed": {
-      "leads": 7,
+      "leads": 10,
+      "passed": 0,
+      "active": 0
+    },
+    "google-news": {
+      "leads": 8,
       "passed": 0,
       "active": 0
     },
@@ -90,7 +90,7 @@
     }
   },
   "totals": {
-    "leads": 534,
+    "leads": 521,
     "passed": 0,
     "active": 0
   }
