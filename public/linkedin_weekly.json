@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:17:17+05:30",
-  "week_of": "2026-12-11",
+  "generated_at": "2026-12-12T07:19:13+05:30",
+  "week_of": "2026-12-12",
   "window_days": 7,
   "india_window": "most recent verified listings (quiet window)",
   "global_window": "last 7 day(s)",
@@ -29,41 +29,29 @@
     {
       "position": 2,
       "registry": "global",
-      "id": "senior-programme-officer-nature-based-solutions-nbs-2-positi",
-      "title": "Senior Programme Officer, Nature-based Solutions (NbS), (2 Positions)",
+      "id": "field-operations-associate-pigeon-island-seascape-internatio",
+      "title": "Field Operations Associate - Pigeon Island Seascape",
       "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Eastern and Southern Africa Regional Office Nairobi Kenya",
+      "location": "Sri Lanka Country Office Colombo Sri Lanka As a local recruitment",
       "position_type": "Full-Time Corporate / NGO",
       "opportunity_kind": "Job / Career",
       "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/senior-programme-officer-nature-based-solutions-nbs-2-positi"
+      "url": "https://www.urbanforestpark.com/jobs/field-operations-associate-pigeon-island-seascape-internatio"
     },
     {
       "position": 3,
       "registry": "global",
-      "id": "consultancy-for-midterm-review-of-wwf-gef-climate-resilience",
-      "title": "Consultancy for Midterm Review of WWF GEF Climate Resilience Project in Nepal",
-      "organization": "World Wide Fund For Nature",
-      "location": "Remote",
+      "id": "field-operations-associate-kayankerni-seascape-international",
+      "title": "Field Operations Associate - Kayankerni Seascape",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "location": "Sri Lanka Country Office Colombo Sri Lanka As a local recruitment",
       "position_type": "Full-Time Corporate / NGO",
       "opportunity_kind": "Job / Career",
-      "score": 46.0,
-      "url": "https://www.urbanforestpark.com/jobs/consultancy-for-midterm-review-of-wwf-gef-climate-resilience"
+      "score": 48.0,
+      "url": "https://www.urbanforestpark.com/jobs/field-operations-associate-kayankerni-seascape-international"
     },
     {
       "position": 4,
-      "registry": "india",
-      "id": "climate-repair-student-grants-cambridge",
-      "title": "Climate Repair Student Grants (up to £1000)",
-      "organization": "University of Cambridge – Centre for Climate Repair",
-      "location": "Cambridge",
-      "position_type": "Young Professional / Consultant (Contractual)",
-      "opportunity_kind": "Job / Career",
-      "score": 27.0,
-      "url": "https://www.urbanforestpark.com/jobs/climate-repair-student-grants-cambridge"
-    },
-    {
-      "position": 5,
       "registry": "india",
       "id": "sardar-patel-cm-fellowship-gujarat-2027",
       "title": "Sardar Patel Good Governance CM Fellowship 2027-28",
@@ -75,7 +63,7 @@
       "url": "https://www.urbanforestpark.com/jobs/sardar-patel-cm-fellowship-gujarat-2027"
     },
     {
-      "position": 6,
+      "position": 5,
       "registry": "india",
       "id": "nlsiu-phd-law-social-sciences-2027",
       "title": "PhD (Law) and PhD (Social Sciences, Humanities & Public Policy) 2027-28",
@@ -87,7 +75,7 @@
       "url": "https://www.urbanforestpark.com/jobs/nlsiu-phd-law-social-sciences-2027"
     },
     {
-      "position": 7,
+      "position": 6,
       "registry": "india",
       "id": "iitk-faculty-school-of-sustainability-kanpur-2026",
       "title": "Faculty Position - School of Sustainability",
@@ -99,19 +87,19 @@
       "url": "https://www.urbanforestpark.com/jobs/iitk-faculty-school-of-sustainability-kanpur-2026"
     },
     {
-      "position": 8,
+      "position": 7,
       "registry": "india",
-      "id": "phd-renewable-energy-amrita-vishwa-vidyapeetham",
-      "title": "PhD Position in Renewable Energy and Sustainable Thermal Technologies",
-      "organization": "Amrita Vishwa Vidyapeetham",
-      "location": "Chennai, Tamil Nadu",
-      "position_type": "PhD / Doctoral Fellowship",
-      "opportunity_kind": "Scholarship",
-      "score": 20.0,
-      "url": "https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham"
+      "id": "moefcc-internship-scheme-2027",
+      "title": "MoEFCC Internship Scheme 2027",
+      "organization": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+      "location": "New Delhi, Delhi",
+      "position_type": "Fellowship / Internship",
+      "opportunity_kind": "Job / Career",
+      "score": 21.0,
+      "url": "https://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027"
     },
     {
-      "position": 9,
+      "position": 8,
       "registry": "india",
       "id": "atree-ihr-fellowship-2026",
       "title": "IHR Fellowship 2026",
@@ -123,7 +111,7 @@
       "url": "https://www.urbanforestpark.com/jobs/atree-ihr-fellowship-2026"
     },
     {
-      "position": 10,
+      "position": 9,
       "registry": "india",
       "id": "field-survey-plantation-monitoring-intern-varaha",
       "title": "Field Survey & Plantation Monitoring Intern",
@@ -133,7 +121,19 @@
       "opportunity_kind": "Internship",
       "score": 17.0,
       "url": "https://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha"
+    },
+    {
+      "position": 10,
+      "registry": "india",
+      "id": "phd-renewable-energy-amrita-vishwa-vidyapeetham",
+      "title": "PhD Position in Renewable Energy and Sustainable Thermal Technologies",
+      "organization": "Amrita Vishwa Vidyapeetham",
+      "location": "Chennai, Tamil Nadu",
+      "position_type": "PhD / Doctoral Fellowship",
+      "opportunity_kind": "Scholarship",
+      "score": 15.0,
+      "url": "https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham"
     }
   ],
-  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (7 India + 3 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Project Associate – Kiwa Initiative Local Component A — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Project Associate / Research Associate)\nhttps://www.urbanforestpark.com/jobs/project-associate-kiwa-initiative-local-component-a-internat\n\n2. [GLOBAL] Senior Programme Officer, Nature-based Solutions (NbS), (2 Positions) — International Union for Conservation of Nature (IUCN) (Eastern and Southern Africa Regional Office Nairobi Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/senior-programme-officer-nature-based-solutions-nbs-2-positi\n\n3. [GLOBAL] Consultancy for Midterm Review of WWF GEF Climate Resilience Project in Nepal — World Wide Fund For Nature (Remote | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/consultancy-for-midterm-review-of-wwf-gef-climate-resilience\n\n4. [INDIA] Climate Repair Student Grants (up to £1000) — University of Cambridge – Centre for Climate Repair (Cambridge | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/climate-repair-student-grants-cambridge\n\n5. [INDIA] Sardar Patel Good Governance CM Fellowship 2027-28 — Government of Gujarat (SPIPA) (Gandhinagar, Gujarat | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/sardar-patel-cm-fellowship-gujarat-2027\n\n6. [INDIA] PhD (Law) and PhD (Social Sciences, Humanities & Public Policy) 2027-28 — National Law School of India University (NLSIU) (Bengaluru, Karnataka | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/nlsiu-phd-law-social-sciences-2027\n\n7. [INDIA] Faculty Position - School of Sustainability — Indian Institute of Technology Kanpur (Kanpur, Uttar Pradesh | Faculty / Academic)\nhttps://www.urbanforestpark.com/jobs/iitk-faculty-school-of-sustainability-kanpur-2026\n\n8. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n9. [INDIA] IHR Fellowship 2026 — Ashoka Trust for Research in Ecology and the Environment (ATREE) (Gangtok / Kalimpong | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/atree-ihr-fellowship-2026\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (7 India + 3 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Project Associate – Kiwa Initiative Local Component A — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Project Associate / Research Associate)\nhttps://www.urbanforestpark.com/jobs/project-associate-kiwa-initiative-local-component-a-internat\n\n2. [GLOBAL] Field Operations Associate - Pigeon Island Seascape — International Union for Conservation of Nature (IUCN) (Sri Lanka Country Office Colombo Sri Lanka As a local recruitment | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/field-operations-associate-pigeon-island-seascape-internatio\n\n3. [GLOBAL] Field Operations Associate - Kayankerni Seascape — International Union for Conservation of Nature (IUCN) (Sri Lanka Country Office Colombo Sri Lanka As a local recruitment | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/field-operations-associate-kayankerni-seascape-international\n\n4. [INDIA] Sardar Patel Good Governance CM Fellowship 2027-28 — Government of Gujarat (SPIPA) (Gandhinagar, Gujarat | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/sardar-patel-cm-fellowship-gujarat-2027\n\n5. [INDIA] PhD (Law) and PhD (Social Sciences, Humanities & Public Policy) 2027-28 — National Law School of India University (NLSIU) (Bengaluru, Karnataka | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/nlsiu-phd-law-social-sciences-2027\n\n6. [INDIA] Faculty Position - School of Sustainability — Indian Institute of Technology Kanpur (Kanpur, Uttar Pradesh | Faculty / Academic)\nhttps://www.urbanforestpark.com/jobs/iitk-faculty-school-of-sustainability-kanpur-2026\n\n7. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n8. [INDIA] IHR Fellowship 2026 — Ashoka Trust for Research in Ecology and the Environment (ATREE) (Gangtok / Kalimpong | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/atree-ihr-fellowship-2026\n\n9. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\n10. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
