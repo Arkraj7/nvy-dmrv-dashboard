@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-11T07:17:18+05:30",
-  "last_updated_ist": "2026-12-11T07:17:18+05:30",
-  "last_pipeline_run_date_ist": "2026-12-11",
-  "active_open_jobs": 91,
+  "last_updated": "2026-12-12T07:19:11+05:30",
+  "last_updated_ist": "2026-12-12T07:19:11+05:30",
+  "last_pipeline_run_date_ist": "2026-12-12",
+  "active_open_jobs": 90,
   "opened_this_week": 0,
-  "passed_this_week": 101,
-  "total_archived_jobs": 331,
+  "passed_this_week": 100,
+  "total_archived_jobs": 332,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
@@ -51,8 +51,8 @@
       "archived": 6
     },
     "Grants & Research Funding": {
-      "active": 1,
-      "archived": 2
+      "active": 0,
+      "archived": 3
     },
     "Workshops, Training & Capacity Building": {
       "active": 0,
@@ -94,21 +94,21 @@
   "active_global_jobs": 77,
   "active_global_portals": 12,
   "total_global_records": 89,
-  "total_archived_global_jobs": 247,
+  "total_archived_global_jobs": 251,
   "global_jobs_by_region": {
-    "North America": 7,
-    "Asia-Pacific": 16,
-    "Global / Remote": 20,
     "Africa & Middle East": 7,
-    "UN / Multilateral": 3,
-    "Latin America": 3,
-    "Europe": 21
+    "Asia-Pacific": 18,
+    "Europe": 20,
+    "Global / Remote": 20,
+    "Latin America": 2,
+    "North America": 7,
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 61,
-    "Internship": 4,
+    "Fellowship": 3,
     "Grant / Funding": 4,
-    "Scholarship": 5,
-    "Fellowship": 3
+    "Internship": 4,
+    "Job / Career": 62,
+    "Scholarship": 4
   }
 }

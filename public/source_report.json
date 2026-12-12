@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:47:14",
+  "generated_at": "2026-12-12T01:49:11",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -33,18 +33,18 @@
   },
   "state_queries": 15,
   "sources": {
-    "linkedin": {
-      "leads": 260,
+    "official-page": {
+      "leads": 154,
       "passed": 0,
       "active": 0
     },
-    "official-page": {
-      "leads": 156,
+    "linkedin": {
+      "leads": 146,
       "passed": 0,
       "active": 0
     },
     "naukri": {
-      "leads": 40,
+      "leads": 119,
       "passed": 0,
       "active": 0
     },
@@ -59,12 +59,12 @@
       "active": 0
     },
     "indeed": {
-      "leads": 10,
+      "leads": 12,
       "passed": 0,
       "active": 0
     },
     "google-news": {
-      "leads": 8,
+      "leads": 5,
       "passed": 0,
       "active": 0
     },
@@ -73,13 +73,13 @@
       "passed": 0,
       "active": 0
     },
-    "freejobalert": {
+    "portal:wri-india": {
       "leads": 2,
       "passed": 0,
       "active": 0
     },
-    "portal:wri-india": {
-      "leads": 2,
+    "freejobalert": {
+      "leads": 1,
       "passed": 0,
       "active": 0
     },
@@ -90,7 +90,7 @@
     }
   },
   "totals": {
-    "leads": 521,
+    "leads": 482,
     "passed": 0,
     "active": 0
   }
