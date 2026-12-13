@@ -128,7 +128,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG Jobs in India 2026 | Carbon, Markets & Corp Sustainability",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/global-climate-sustainability-opportunities",
@@ -509,7 +509,7 @@
       ],
       "search_intent": "transactional",
       "h1": "Sustainability Jobs in India 2026 | Climate, ESG & EHS",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-jobs-for-freshers",
@@ -526,7 +526,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG Jobs for Freshers India 2026 | Entry-Level Roles",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/entry-level-environmental-jobs",
@@ -544,7 +544,7 @@
       ],
       "search_intent": "transactional",
       "h1": "Entry Level Environmental Jobs India 2026 | JRF & Field",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/remote-environmental-jobs",
@@ -581,7 +581,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG & Sustainability Jobs Delhi NCR 2026 | Gurugram Noida",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-sustainability-jobs-karnataka",
@@ -599,7 +599,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG & Sustainability Jobs Karnataka 2026 | Bengaluru",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-jobs-bangalore",
@@ -617,7 +617,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG Jobs Bangalore (Bengaluru) 2026 | Corporate Climate Tech",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-sustainability-jobs-maharashtra",
@@ -635,7 +635,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG & Sustainability Jobs Maharashtra 2026 | Mumbai",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/esg-jobs-mumbai",
@@ -651,7 +651,7 @@
       ],
       "search_intent": "transactional",
       "h1": "ESG Jobs Mumbai 2026 | Finance Corporate Climate",
-      "indexable": true
+      "indexable": false
     }
   ]
 }
