@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:59:01",
+  "generated_at": "2026-12-13T08:24:30",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,12 +34,12 @@
   "state_queries": 15,
   "sources": {
     "official-page": {
-      "leads": 154,
+      "leads": 169,
       "passed": 0,
       "active": 0
     },
     "linkedin": {
-      "leads": 145,
+      "leads": 168,
       "passed": 0,
       "active": 0
     },
@@ -90,7 +90,7 @@
     }
   },
   "totals": {
-    "leads": 474,
+    "leads": 512,
     "passed": 0,
     "active": 0
   }
