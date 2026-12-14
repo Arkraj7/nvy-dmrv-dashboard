@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-13T13:54:34+05:30",
-  "last_updated_ist": "2026-12-13T13:54:34+05:30",
-  "last_pipeline_run_date_ist": "2026-12-13",
-  "active_open_jobs": 10,
+  "last_updated": "2026-12-14T13:35:35+05:30",
+  "last_updated_ist": "2026-12-14T13:35:35+05:30",
+  "last_pipeline_run_date_ist": "2026-12-14",
+  "active_open_jobs": 9,
   "opened_this_week": 0,
-  "passed_this_week": 169,
-  "total_archived_jobs": 412,
+  "passed_this_week": 158,
+  "total_archived_jobs": 413,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
@@ -35,8 +35,8 @@
       "archived": 8
     },
     "Conferences, Summits & Events": {
-      "active": 1,
-      "archived": 6
+      "active": 0,
+      "archived": 7
     },
     "Climate Policy, Think-Tanks & Fellowships": {
       "active": 0,
@@ -88,19 +88,19 @@
   "total_global_records": 70,
   "total_archived_global_jobs": 267,
   "global_jobs_by_region": {
-    "Europe": 15,
-    "North America": 7,
-    "Asia-Pacific": 15,
-    "Global / Remote": 9,
     "Africa & Middle East": 7,
-    "UN / Multilateral": 3,
-    "Latin America": 2
+    "Asia-Pacific": 15,
+    "Europe": 15,
+    "Global / Remote": 9,
+    "Latin America": 2,
+    "North America": 7,
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 47,
-    "Internship": 3,
+    "Fellowship": 2,
     "Grant / Funding": 2,
-    "Scholarship": 4,
-    "Fellowship": 2
+    "Internship": 3,
+    "Job / Career": 47,
+    "Scholarship": 4
   }
 }
