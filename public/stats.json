@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T13:35:39+05:30",
-  "last_updated_ist": "2026-12-14T13:35:39+05:30",
-  "last_pipeline_run_date_ist": "2026-12-14",
+  "last_updated": "2026-12-15T07:41:56+05:30",
+  "last_updated_ist": "2026-12-15T07:41:56+05:30",
+  "last_pipeline_run_date_ist": "2026-12-15",
   "active_open_jobs": 9,
   "opened_this_week": 0,
-  "passed_this_week": 158,
+  "passed_this_week": 154,
   "total_archived_jobs": 413,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
@@ -83,24 +83,25 @@
     "Sikkim / West Bengal": 1,
     "West Bengal": 1
   },
-  "active_global_jobs": 58,
+  "active_global_jobs": 56,
   "active_global_portals": 12,
-  "total_global_records": 70,
-  "total_archived_global_jobs": 267,
+  "total_global_records": 68,
+  "total_archived_global_jobs": 272,
   "global_jobs_by_region": {
-    "Europe": 15,
+    "Africa & Middle East": 9,
+    "Asia-Pacific": 11,
+    "Europe": 14,
+    "Global / Remote": 10,
+    "Latin America": 2,
     "North America": 7,
-    "Asia-Pacific": 15,
-    "Global / Remote": 9,
-    "Africa & Middle East": 7,
-    "UN / Multilateral": 3,
-    "Latin America": 2
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 47,
-    "Internship": 3,
+    "Competition / Award": 1,
+    "Fellowship": 1,
     "Grant / Funding": 2,
-    "Scholarship": 4,
-    "Fellowship": 2
+    "Internship": 3,
+    "Job / Career": 45,
+    "Scholarship": 4
   }
 }
