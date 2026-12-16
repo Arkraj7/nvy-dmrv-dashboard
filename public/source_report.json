@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:11:56",
+  "generated_at": "2026-12-16T01:31:01",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -33,18 +33,13 @@
   },
   "state_queries": 15,
   "sources": {
-    "official-page": {
-      "leads": 170,
-      "passed": 0,
-      "active": 0
-    },
-    "naukri": {
-      "leads": 136,
-      "passed": 0,
-      "active": 0
-    },
     "linkedin": {
-      "leads": 130,
+      "leads": 263,
+      "passed": 0,
+      "active": 0
+    },
+    "official-page": {
+      "leads": 157,
       "passed": 0,
       "active": 0
     },
@@ -63,13 +58,13 @@
       "passed": 0,
       "active": 0
     },
-    "reliefweb-rss": {
+    "indeed": {
       "leads": 5,
       "passed": 0,
       "active": 0
     },
-    "indeed": {
-      "leads": 2,
+    "reliefweb-rss": {
+      "leads": 5,
       "passed": 0,
       "active": 0
     },
@@ -82,10 +77,15 @@
       "leads": 1,
       "passed": 0,
       "active": 0
+    },
+    "portal:atree": {
+      "leads": 1,
+      "passed": 0,
+      "active": 0
     }
   },
   "totals": {
-    "leads": 491,
+    "leads": 479,
     "passed": 0,
     "active": 0
   }

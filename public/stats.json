@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-15T07:42:00+05:30",
-  "last_updated_ist": "2026-12-15T07:42:00+05:30",
-  "last_pipeline_run_date_ist": "2026-12-15",
-  "active_open_jobs": 9,
+  "last_updated": "2026-12-16T07:01:01+05:30",
+  "last_updated_ist": "2026-12-16T07:01:01+05:30",
+  "last_pipeline_run_date_ist": "2026-12-16",
+  "active_open_jobs": 8,
   "opened_this_week": 0,
-  "passed_this_week": 154,
-  "total_archived_jobs": 413,
+  "passed_this_week": 148,
+  "total_archived_jobs": 414,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
@@ -31,8 +31,8 @@
       "archived": 165
     },
     "Fellowships & Leadership Programs": {
-      "active": 2,
-      "archived": 8
+      "active": 1,
+      "archived": 9
     },
     "Conferences, Summits & Events": {
       "active": 0,
@@ -78,30 +78,28 @@
   "by_state": {
     "Tamil Nadu": 2,
     "Delhi": 1,
-    "Gujarat": 1,
     "Maharashtra": 1,
     "Sikkim / West Bengal": 1,
     "West Bengal": 1
   },
-  "active_global_jobs": 56,
+  "active_global_jobs": 58,
   "active_global_portals": 12,
-  "total_global_records": 68,
-  "total_archived_global_jobs": 272,
+  "total_global_records": 70,
+  "total_archived_global_jobs": 276,
   "global_jobs_by_region": {
+    "Africa & Middle East": 11,
+    "Asia-Pacific": 10,
+    "Europe": 13,
     "Global / Remote": 10,
-    "Africa & Middle East": 9,
-    "Europe": 14,
-    "North America": 7,
-    "Asia-Pacific": 11,
-    "UN / Multilateral": 3,
-    "Latin America": 2
+    "Latin America": 2,
+    "North America": 8,
+    "UN / Multilateral": 4
   },
   "global_jobs_by_kind": {
     "Competition / Award": 1,
-    "Job / Career": 45,
-    "Internship": 3,
     "Grant / Funding": 2,
-    "Scholarship": 4,
-    "Fellowship": 1
+    "Internship": 3,
+    "Job / Career": 48,
+    "Scholarship": 4
   }
 }
