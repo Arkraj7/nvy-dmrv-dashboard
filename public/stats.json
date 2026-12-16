@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T07:01:01+05:30",
-  "last_updated_ist": "2026-12-16T07:01:01+05:30",
+  "last_updated": "2026-12-16T07:01:23+05:30",
+  "last_updated_ist": "2026-12-16T07:01:23+05:30",
   "last_pipeline_run_date_ist": "2026-12-16",
   "active_open_jobs": 8,
   "opened_this_week": 0,
@@ -82,24 +82,24 @@
     "Sikkim / West Bengal": 1,
     "West Bengal": 1
   },
-  "active_global_jobs": 58,
+  "active_global_jobs": 57,
   "active_global_portals": 12,
-  "total_global_records": 70,
+  "total_global_records": 69,
   "total_archived_global_jobs": 276,
   "global_jobs_by_region": {
     "Africa & Middle East": 11,
-    "Asia-Pacific": 10,
-    "Europe": 13,
+    "UN / Multilateral": 4,
     "Global / Remote": 10,
-    "Latin America": 2,
-    "North America": 8,
-    "UN / Multilateral": 4
+    "Europe": 13,
+    "North America": 7,
+    "Asia-Pacific": 10,
+    "Latin America": 2
   },
   "global_jobs_by_kind": {
+    "Job / Career": 47,
     "Competition / Award": 1,
-    "Grant / Funding": 2,
     "Internship": 3,
-    "Job / Career": 48,
+    "Grant / Funding": 2,
     "Scholarship": 4
   }
 }
