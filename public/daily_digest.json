@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16",
-  "new_count": 6,
+  "generated_at": "2026-12-17",
+  "new_count": 3,
   "count": 10,
-  "heading": "🌱 Fresh Green Jobs, Fellowships & Research Roles — 16 Dec 2026",
+  "heading": "🧭 Your Daily Green Career Mix — 17 Dec 2026",
   "site": "https://www.urbanforestpark.com",
   "jobs": [
     {
@@ -23,38 +23,55 @@
       "is_new": false
     },
     {
-      "id": "climate-collective-communications-associate-remote-2026",
-      "clean_title": "Communications Associate",
-      "organization": "Climate Collective Foundation",
-      "city": "Remote",
+      "id": "finance-business-operations-intern-international-union-for-c",
+      "clean_title": "Finance & Business Operations Intern",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "city": "Centre for Mediterranean Cooperation Malaga Spain",
       "state": "",
-      "category": "ESG, Carbon Markets & Corporate Sustainability",
-      "position_type": "Full-Time Corporate / NGO",
-      "qualification_summary": "4-7 years of communications or editorial experience; excellent writing and editing skills; campaign management and stakeholder engagement.",
-      "compensation_or_fellowship": "Based on experience and expertise",
-      "valid_through": "2026-12-16",
-      "source_portal": "LinkedIn post (Climate Collective Foundation)",
-      "url": "https://www.urbanforestpark.com/jobs/climate-collective-communications-associate-remote-2026",
-      "badge": "⏳",
-      "track": "esg",
-      "is_new": false
+      "category": "Internships & Student Traineeships",
+      "position_type": "Fellowship / Internship",
+      "qualification_summary": "• Currently enrolled in, or studying towards, a Bachelor’s or Master’s degree in Business Administration, International Relations, Finance, Accounting, Management, law or a related field. • Previous experience supporting financial admin procurement processes, expense claims, invoice processing, reporting, or documentation management is an asset. • Proficiency in Microsoft Offic",
+      "compensation_or_fellowship": "Not disclosed - see official portal",
+      "valid_through": "2027-01-09",
+      "source_portal": "Official Organization Website",
+      "url": "https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c",
+      "badge": "🆕",
+      "track": "global",
+      "is_new": true
     },
     {
-      "id": "vigors-gis-remote-sensing-instructor-remote-2026",
-      "clean_title": "GIS/Remote Sensing Instructor",
-      "organization": "Virtual Institute of GIS & Remote Sensing (VIGRS)",
-      "city": "Remote",
+      "id": "pasante-de-recursos-humanos-international-union-for-conserva",
+      "clean_title": "Pasante de Recursos Humanos",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "city": "Regional Office for Mexico",
       "state": "",
-      "category": "GIS, Remote Sensing & Earth Observation",
+      "category": "Forestry, Wildlife & Afforestation",
       "position_type": "Full-Time Corporate / NGO",
-      "qualification_summary": "Knowledge of GIS, Remote Sensing, Geography or related fields; teaching experience not compulsory.",
-      "compensation_or_fellowship": "Not disclosed",
-      "valid_through": "2026-12-16",
-      "source_portal": "LinkedIn post (VIGRS)",
-      "url": "https://www.urbanforestpark.com/jobs/vigors-gis-remote-sensing-instructor-remote-2026",
-      "badge": "⏳",
-      "track": "gis",
-      "is_new": false
+      "qualification_summary": "• • Estudiante de Administración de Empresas. contabilidad, Sociología, Psicología, Recursos Humanos, Ingeniería Industrial, o profesión afín, de igual manera puede ser estudiante del área técnica en áreas afines. • • Los pasantes deben presentar carta de la universidad donde se solicite el tiempo de pasantía como parte del proceso de graduación y seguro de estudiante • • Nivel",
+      "compensation_or_fellowship": "Not disclosed - see official portal",
+      "valid_through": "2027-01-11",
+      "source_portal": "Official Organization Website",
+      "url": "https://www.urbanforestpark.com/jobs/pasante-de-recursos-humanos-international-union-for-conserva",
+      "badge": "🆕",
+      "track": "global",
+      "is_new": true
+    },
+    {
+      "id": "senior-associate-global-talent-acquisition-world-resources-i",
+      "clean_title": "Senior Associate, Global Talent Acquisition",
+      "organization": "World Resources Institute (WRI)",
+      "city": "Nairobi",
+      "state": "",
+      "category": "Research Associate & Project Staff (Contractual)",
+      "position_type": "Full-Time Corporate / NGO",
+      "qualification_summary": "A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.",
+      "compensation_or_fellowship": "Not disclosed - see official portal",
+      "valid_through": "2027-01-04",
+      "source_portal": "Official Organization Website",
+      "url": "https://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i",
+      "badge": "🆕",
+      "track": "global",
+      "is_new": true
     },
     {
       "id": "capacity-development-specialist-cimmyt-cifor-icraf-landscape",
@@ -69,25 +86,8 @@
       "valid_through": "2026-12-31",
       "source_portal": "Official Organization Website",
       "url": "https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape",
-      "badge": "🆕",
+      "badge": "📌",
       "track": "global",
-      "is_new": true
-    },
-    {
-      "id": "jpalsouth-research-manager-better-bricks-2026",
-      "clean_title": "Research Manager - Better Bricks",
-      "organization": "J-PAL South Asia",
-      "city": "West Bengal",
-      "state": "West Bengal",
-      "category": "Research Associate & Project Staff (Contractual)",
-      "position_type": "Project Associate / Research Associate",
-      "qualification_summary": "Strong research management experience, understanding of environmental policy, ability to work with researchers, government stakeholders, field teams.",
-      "compensation_or_fellowship": "Not disclosed",
-      "valid_through": "2026-12-16",
-      "source_portal": "LinkedIn post (J-PAL South Asia)",
-      "url": "https://www.urbanforestpark.com/jobs/jpalsouth-research-manager-better-bricks-2026",
-      "badge": "⏳",
-      "track": "academic",
       "is_new": false
     },
     {
@@ -103,9 +103,9 @@
       "valid_through": "2026-12-31",
       "source_portal": "Official Organization Website",
       "url": "https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a",
-      "badge": "🆕",
+      "badge": "📌",
       "track": "global",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "direcci-n-de-energ-a-world-resources-institute-wri",
@@ -120,9 +120,9 @@
       "valid_through": "2027-01-15",
       "source_portal": "Official Organization Website",
       "url": "https://www.urbanforestpark.com/jobs/direcci-n-de-energ-a-world-resources-institute-wri",
-      "badge": "🆕",
+      "badge": "📌",
       "track": "global",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "legal-officer-esaro-nairobi-kenya-international-union-for-co",
@@ -137,9 +137,9 @@
       "valid_through": "2027-01-15",
       "source_portal": "Official Organization Website",
       "url": "https://www.urbanforestpark.com/jobs/legal-officer-esaro-nairobi-kenya-international-union-for-co",
-      "badge": "🆕",
+      "badge": "📌",
       "track": "global",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "program-coordinator-cameroon-cifor-icraf-landscape-alliance",
@@ -154,30 +154,30 @@
       "valid_through": "2026-12-31",
       "source_portal": "Official Organization Website",
       "url": "https://www.urbanforestpark.com/jobs/program-coordinator-cameroon-cifor-icraf-landscape-alliance",
-      "badge": "🆕",
+      "badge": "📌",
       "track": "global",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "programme-and-finance-associate-international-union-for-cons",
-      "clean_title": "Programme and Finance Associate",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "city": "North America Regional Office Washington D.C. United States of America Must be able to commute to the IUCN Washington",
+      "id": "climate-finance-investment-adviser-rwanda-world-resources-in",
+      "clean_title": "Climate Finance & Investment Adviser Rwanda",
+      "organization": "World Resources Institute (WRI)",
+      "city": "Kigali",
       "state": "",
-      "category": "Forestry, Wildlife & Afforestation",
-      "position_type": "Full-Time Corporate / NGO",
-      "qualification_summary": "in respect to finance and reporting are respected through sound monitoring and oversight, and liaison with donors, implementing partners, IUCN regions, and Global Thematic Programmes on financial and administration aspects. • Lead contracting processes for consultancies, implementing partners, and sub-grantees, including drafting agreements, negotiating terms, and coordinating",
-      "compensation_or_fellowship": "SALARY The gross annual salary for this position is between USD 67'727 and USD 84'659",
-      "valid_through": "2027-01-05",
+      "category": "ESG, Carbon Markets & Corporate Sustainability",
+      "position_type": "Young Professional / Consultant (Contractual)",
+      "qualification_summary": "A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.",
+      "compensation_or_fellowship": "Not disclosed - see official portal",
+      "valid_through": "2026-12-22",
       "source_portal": "Official Organization Website",
-      "url": "https://www.urbanforestpark.com/jobs/programme-and-finance-associate-international-union-for-cons",
-      "badge": "🆕",
+      "url": "https://www.urbanforestpark.com/jobs/climate-finance-investment-adviser-rwanda-world-resources-in",
+      "badge": "⏳",
       "track": "global",
-      "is_new": true
+      "is_new": false
     }
   ],
-  "whatsapp_text": "🌱 *India Green, Forestry, JRF & ESG Jobs | पर्यावरण एवं अनुसंधान भर्ती अपडेट*\n🗓️ 2026-12-16 · 10 job(s) · 10 भर्तियाँ\n━━━━━━━━━━━━━━━━━━━━\n\n*🌱 Fresh Green Jobs, Fellowships & Research Roles — 16 Dec 2026*\n\n1. 📌 *PhD Position in Renewable Energy and Sustainable Thermal Technologies*\n🏛️ *Organization:* Amrita Vishwa Vidyapeetham\n📍 *Location:* Chennai, Tamil Nadu\n🎓 *Eligibility:* Master’s in Mechanical / Thermal / Energy Engineering, Physics, or Chemistry\n💰 *Fellowship/Pay:* ₹30,000 / month\n🕒 *Apply before:* 2026-12-27\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n2. ⏳ *Communications Associate*\n🏛️ *Organization:* Climate Collective Foundation\n📍 *Location:* Remote\n🎓 *Eligibility:* 4-7 years of communications or editorial experience; excellent writing and editing skills; campaign management and stakeholder engagement.\n💰 *Fellowship/Pay:* Based on experience and expertise\n🕒 *Apply before:* 2026-12-16\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/climate-collective-communications-associate-remote-2026\n\n3. ⏳ *GIS/Remote Sensing Instructor*\n🏛️ *Organization:* Virtual Institute of GIS & Remote Sensing (VIGRS)\n📍 *Location:* Remote\n🎓 *Eligibility:* Knowledge of GIS, Remote Sensing, Geography or related fields; teaching experience not compulsory.\n💰 *Fellowship/Pay:* Not disclosed\n🕒 *Apply before:* 2026-12-16\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/vigors-gis-remote-sensing-instructor-remote-2026\n\n4. 🆕 *Capacity Development Specialist – CIMMYT*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Kenya\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\n\n5. ⏳ *Research Manager - Better Bricks*\n🏛️ *Organization:* J-PAL South Asia\n📍 *Location:* West Bengal, West Bengal\n🎓 *Eligibility:* Strong research management experience, understanding of environmental policy, ability to work with researchers, government stakeholders, field teams.\n💰 *Fellowship/Pay:* Not disclosed\n🕒 *Apply before:* 2026-12-16\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/jpalsouth-research-manager-better-bricks-2026\n\n6. 🆕 *Country Finance Manager – Kenya – CIMMYT*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Kenya\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\n\n7. 🆕 *Dirección de Energía*\n🏛️ *Organization:* World Resources Institute (WRI)\n📍 *Location:* Remote\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-15\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/direcci-n-de-energ-a-world-resources-institute-wri\n\n8. 🆕 *Legal Officer, ESARO, Nairobi ,Kenya*\n🏛️ *Organization:* International Union for Conservation of Nature (IUCN)\n📍 *Location:* Eastern and Southern Africa Regional Office Nairobi Kenya\n🎓 *Eligibility:* • Law degree from a recognized university. Candidates must meet the legal requirements to perform in-house legal advisory functions in Kenya. 8–10 years of experience as in-house counsel, preferably in an international or non-profit organization. Experience working across multiple jurisdictions and legal systems is an asset. Strong knowledge and experience in contract law, and\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-15\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/legal-officer-esaro-nairobi-kenya-international-union-for-co\n\n9. 🆕 *Program Coordinator- Cameroon*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Cameroon\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/program-coordinator-cameroon-cifor-icraf-landscape-alliance\n\n10. 🆕 *Programme and Finance Associate*\n🏛️ *Organization:* International Union for Conservation of Nature (IUCN)\n📍 *Location:* North America Regional Office Washington D.C. United States of America Must be able to commute to the IUCN Washington\n🎓 *Eligibility:* in respect to finance and reporting are respected through sound monitoring and oversight, and liaison with donors, implementing partners, IUCN regions, and Global Thematic Programmes on financial and administration aspects. • Lead contracting processes for consultancies, implementing partners, and sub-grantees, including drafting agreements, negotiating terms, and coordinating\n💰 *Fellowship/Pay:* SALARY The gross annual salary for this position is between USD 67'727 and USD 84'659\n🕒 *Apply before:* 2027-01-05\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/programme-and-finance-associate-international-union-for-cons\n\n━━━━━━━━━━━━━━━━━━━━\n📡 *Never miss a verified green job:*\n• WhatsApp group: https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\n• Telegram channel: https://t.me/urbanforestpark\n• Full registry: https://www.urbanforestpark.com\n",
-  "telegram_html": "🌱 <b>India Green, Forestry, JRF &amp; ESG Jobs</b> | पर्यावरण एवं अनुसंधान भर्ती अपडेट\n<i>2026-12-16 · 10 job(s) · 10 भर्तियाँ</i>\n\n<b>🌱 Fresh Green Jobs, Fellowships &amp; Research Roles — 16 Dec 2026</b>\n\n<b>1. 📌 PhD Position in Renewable Energy and Sustainable Thermal Technologies</b> — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu)\n🎓 Master’s in Mechanical / Thermal / Energy Engineering, Physics, or Chemistry\n💰 ₹30,000 / month\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\">Full details &amp; apply</a>\n\n<b>2. ⏳ Communications Associate</b> — Climate Collective Foundation (Remote)\n🎓 4-7 years of communications or editorial experience; excellent writing and editing skills; campaign management and stakeholder engagement.\n💰 Based on experience and expertise\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/climate-collective-communications-associate-remote-2026\">Full details &amp; apply</a>\n\n<b>3. ⏳ GIS/Remote Sensing Instructor</b> — Virtual Institute of GIS &amp; Remote Sensing (VIGRS) (Remote)\n🎓 Knowledge of GIS, Remote Sensing, Geography or related fields; teaching experience not compulsory.\n💰 Not disclosed\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/vigors-gis-remote-sensing-instructor-remote-2026\">Full details &amp; apply</a>\n\n<b>4. 🆕 Capacity Development Specialist – CIMMYT</b> — CIFOR-ICRAF (Landscape Alliance) (Kenya)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\">Full details &amp; apply</a>\n\n<b>5. ⏳ Research Manager - Better Bricks</b> — J-PAL South Asia (West Bengal, West Bengal)\n🎓 Strong research management experience, understanding of environmental policy, ability to work with researchers, government stakeholders, field teams.\n💰 Not disclosed\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/jpalsouth-research-manager-better-bricks-2026\">Full details &amp; apply</a>\n\n<b>6. 🆕 Country Finance Manager – Kenya – CIMMYT</b> — CIFOR-ICRAF (Landscape Alliance) (Kenya)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\">Full details &amp; apply</a>\n\n<b>7. 🆕 Dirección de Energía</b> — World Resources Institute (WRI) (Remote)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/direcci-n-de-energ-a-world-resources-institute-wri\">Full details &amp; apply</a>\n\n<b>8. 🆕 Legal Officer, ESARO, Nairobi ,Kenya</b> — International Union for Conservation of Nature (IUCN) (Eastern and Southern Africa Regional Office Nairobi Kenya)\n🎓 • Law degree from a recognized university. Candidates must meet the legal requirements to perform in-house legal advisory functions in Kenya. 8–10 years of experience as in-house counsel, preferably in an international or non-profit organization. Experience working across multiple jurisdictions and legal systems is an asset. Strong knowledge and experience in contract law, and\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/legal-officer-esaro-nairobi-kenya-international-union-for-co\">Full details &amp; apply</a>\n\n<b>9. 🆕 Program Coordinator- Cameroon</b> — CIFOR-ICRAF (Landscape Alliance) (Cameroon)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/program-coordinator-cameroon-cifor-icraf-landscape-alliance\">Full details &amp; apply</a>\n\n<b>10. 🆕 Programme and Finance Associate</b> — International Union for Conservation of Nature (IUCN) (North America Regional Office Washington D.C. United States of America Must be able to commute to the IUCN Washington)\n🎓 in respect to finance and reporting are respected through sound monitoring and oversight, and liaison with donors, implementing partners, IUCN regions, and Global Thematic Programmes on financial and administration aspects. • Lead contracting processes for consultancies, implementing partners, and sub-grantees, including drafting agreements, negotiating terms, and coordinating\n💰 SALARY The gross annual salary for this position is between USD 67'727 and USD 84'659\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/programme-and-finance-associate-international-union-for-cons\">Full details &amp; apply</a>\n\n📡 <b>Never miss an alert:</b>\n• <a href=\"https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\">WhatsApp group</a>\n• <a href=\"https://t.me/urbanforestpark\">Telegram channel</a>\n• <a href=\"https://www.urbanforestpark.com/\">www.urbanforestpark.com</a>",
-  "facebook_text": "🌿 India Green, Forestry, JRF & ESG Jobs\n\n🌱 Fresh Green Jobs, Fellowships & Research Roles — 16 Dec 2026\n\nToday's verified picks (6):\n\n1. PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham\n📍 Chennai, Tamil Nadu · Apply by 2026-12-27\n🔗 https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n2. Communications Associate — Climate Collective Foundation\n📍 Remote · Apply by 2026-12-16\n🔗 https://www.urbanforestpark.com/jobs/climate-collective-communications-associate-remote-2026\n\n3. GIS/Remote Sensing Instructor — Virtual Institute of GIS & Remote Sensing (VIGRS)\n📍 Remote · Apply by 2026-12-16\n🔗 https://www.urbanforestpark.com/jobs/vigors-gis-remote-sensing-instructor-remote-2026\n\n4. Capacity Development Specialist – CIMMYT — CIFOR-ICRAF (Landscape Alliance)\n📍 Kenya · Apply by 2026-12-31\n🔗 https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\n\n5. Research Manager - Better Bricks — J-PAL South Asia\n📍 West Bengal, West Bengal · Apply by 2026-12-16\n🔗 https://www.urbanforestpark.com/jobs/jpalsouth-research-manager-better-bricks-2026\n\n6. Country Finance Manager – Kenya – CIMMYT — CIFOR-ICRAF (Landscape Alliance)\n📍 Kenya · Apply by 2026-12-31\n🔗 https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\n\nPlus 4 more verified roles: https://www.urbanforestpark.com/\n💬 WhatsApp: https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\n📣 Telegram: https://t.me/urbanforestpark\n\n#GreenJobs #EnvironmentalJobs #ForestryJobs #ESGJobs #JRF #GIS #ClimateJobs #Sustainability\n",
+  "whatsapp_text": "🌱 *India Green, Forestry, JRF & ESG Jobs | पर्यावरण एवं अनुसंधान भर्ती अपडेट*\n🗓️ 2026-12-17 · 10 job(s) · 10 भर्तियाँ\n━━━━━━━━━━━━━━━━━━━━\n\n*🧭 Your Daily Green Career Mix — 17 Dec 2026*\n\n1. 📌 *PhD Position in Renewable Energy and Sustainable Thermal Technologies*\n🏛️ *Organization:* Amrita Vishwa Vidyapeetham\n📍 *Location:* Chennai, Tamil Nadu\n🎓 *Eligibility:* Master’s in Mechanical / Thermal / Energy Engineering, Physics, or Chemistry\n💰 *Fellowship/Pay:* ₹30,000 / month\n🕒 *Apply before:* 2026-12-27\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n2. 🆕 *Finance & Business Operations Intern*\n🏛️ *Organization:* International Union for Conservation of Nature (IUCN)\n📍 *Location:* Centre for Mediterranean Cooperation Malaga Spain\n🎓 *Eligibility:* • Currently enrolled in, or studying towards, a Bachelor’s or Master’s degree in Business Administration, International Relations, Finance, Accounting, Management, law or a related field. • Previous experience supporting financial admin procurement processes, expense claims, invoice processing, reporting, or documentation management is an asset. • Proficiency in Microsoft Offic\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-09\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c\n\n3. 🆕 *Pasante de Recursos Humanos*\n🏛️ *Organization:* International Union for Conservation of Nature (IUCN)\n📍 *Location:* Regional Office for Mexico\n🎓 *Eligibility:* • • Estudiante de Administración de Empresas. contabilidad, Sociología, Psicología, Recursos Humanos, Ingeniería Industrial, o profesión afín, de igual manera puede ser estudiante del área técnica en áreas afines. • • Los pasantes deben presentar carta de la universidad donde se solicite el tiempo de pasantía como parte del proceso de graduación y seguro de estudiante • • Nivel\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-11\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/pasante-de-recursos-humanos-international-union-for-conserva\n\n4. 🆕 *Senior Associate, Global Talent Acquisition*\n🏛️ *Organization:* World Resources Institute (WRI)\n📍 *Location:* Nairobi\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-04\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i\n\n5. 📌 *Capacity Development Specialist – CIMMYT*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Kenya\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\n\n6. 📌 *Country Finance Manager – Kenya – CIMMYT*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Kenya\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\n\n7. 📌 *Dirección de Energía*\n🏛️ *Organization:* World Resources Institute (WRI)\n📍 *Location:* Remote\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-15\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/direcci-n-de-energ-a-world-resources-institute-wri\n\n8. 📌 *Legal Officer, ESARO, Nairobi ,Kenya*\n🏛️ *Organization:* International Union for Conservation of Nature (IUCN)\n📍 *Location:* Eastern and Southern Africa Regional Office Nairobi Kenya\n🎓 *Eligibility:* • Law degree from a recognized university. Candidates must meet the legal requirements to perform in-house legal advisory functions in Kenya. 8–10 years of experience as in-house counsel, preferably in an international or non-profit organization. Experience working across multiple jurisdictions and legal systems is an asset. Strong knowledge and experience in contract law, and\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2027-01-15\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/legal-officer-esaro-nairobi-kenya-international-union-for-co\n\n9. 📌 *Program Coordinator- Cameroon*\n🏛️ *Organization:* CIFOR-ICRAF (Landscape Alliance)\n📍 *Location:* Cameroon\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-31\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/program-coordinator-cameroon-cifor-icraf-landscape-alliance\n\n10. ⏳ *Climate Finance & Investment Adviser Rwanda*\n🏛️ *Organization:* World Resources Institute (WRI)\n📍 *Location:* Kigali\n🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 *Fellowship/Pay:* Not disclosed - see official portal\n🕒 *Apply before:* 2026-12-22\n\n🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/climate-finance-investment-adviser-rwanda-world-resources-in\n\n━━━━━━━━━━━━━━━━━━━━\n📡 *Never miss a verified green job:*\n• WhatsApp group: https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\n• Telegram channel: https://t.me/urbanforestpark\n• Full registry: https://www.urbanforestpark.com\n",
+  "telegram_html": "🌱 <b>India Green, Forestry, JRF &amp; ESG Jobs</b> | पर्यावरण एवं अनुसंधान भर्ती अपडेट\n<i>2026-12-17 · 10 job(s) · 10 भर्तियाँ</i>\n\n<b>🧭 Your Daily Green Career Mix — 17 Dec 2026</b>\n\n<b>1. 📌 PhD Position in Renewable Energy and Sustainable Thermal Technologies</b> — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu)\n🎓 Master’s in Mechanical / Thermal / Energy Engineering, Physics, or Chemistry\n💰 ₹30,000 / month\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\">Full details &amp; apply</a>\n\n<b>2. 🆕 Finance &amp; Business Operations Intern</b> — International Union for Conservation of Nature (IUCN) (Centre for Mediterranean Cooperation Malaga Spain)\n🎓 • Currently enrolled in, or studying towards, a Bachelor’s or Master’s degree in Business Administration, International Relations, Finance, Accounting, Management, law or a related field. • Previous experience supporting financial admin procurement processes, expense claims, invoice processing, reporting, or documentation management is an asset. • Proficiency in Microsoft Offic\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c\">Full details &amp; apply</a>\n\n<b>3. 🆕 Pasante de Recursos Humanos</b> — International Union for Conservation of Nature (IUCN) (Regional Office for Mexico)\n🎓 • • Estudiante de Administración de Empresas. contabilidad, Sociología, Psicología, Recursos Humanos, Ingeniería Industrial, o profesión afín, de igual manera puede ser estudiante del área técnica en áreas afines. • • Los pasantes deben presentar carta de la universidad donde se solicite el tiempo de pasantía como parte del proceso de graduación y seguro de estudiante • • Nivel\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/pasante-de-recursos-humanos-international-union-for-conserva\">Full details &amp; apply</a>\n\n<b>4. 🆕 Senior Associate, Global Talent Acquisition</b> — World Resources Institute (WRI) (Nairobi)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i\">Full details &amp; apply</a>\n\n<b>5. 📌 Capacity Development Specialist – CIMMYT</b> — CIFOR-ICRAF (Landscape Alliance) (Kenya)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\">Full details &amp; apply</a>\n\n<b>6. 📌 Country Finance Manager – Kenya – CIMMYT</b> — CIFOR-ICRAF (Landscape Alliance) (Kenya)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\">Full details &amp; apply</a>\n\n<b>7. 📌 Dirección de Energía</b> — World Resources Institute (WRI) (Remote)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/direcci-n-de-energ-a-world-resources-institute-wri\">Full details &amp; apply</a>\n\n<b>8. 📌 Legal Officer, ESARO, Nairobi ,Kenya</b> — International Union for Conservation of Nature (IUCN) (Eastern and Southern Africa Regional Office Nairobi Kenya)\n🎓 • Law degree from a recognized university. Candidates must meet the legal requirements to perform in-house legal advisory functions in Kenya. 8–10 years of experience as in-house counsel, preferably in an international or non-profit organization. Experience working across multiple jurisdictions and legal systems is an asset. Strong knowledge and experience in contract law, and\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/legal-officer-esaro-nairobi-kenya-international-union-for-co\">Full details &amp; apply</a>\n\n<b>9. 📌 Program Coordinator- Cameroon</b> — CIFOR-ICRAF (Landscape Alliance) (Cameroon)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/program-coordinator-cameroon-cifor-icraf-landscape-alliance\">Full details &amp; apply</a>\n\n<b>10. ⏳ Climate Finance &amp; Investment Adviser Rwanda</b> — World Resources Institute (WRI) (Kigali)\n🎓 A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.\n💰 Not disclosed - see official portal\n🔗 <a href=\"https://www.urbanforestpark.com/jobs/climate-finance-investment-adviser-rwanda-world-resources-in\">Full details &amp; apply</a>\n\n📡 <b>Never miss an alert:</b>\n• <a href=\"https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\">WhatsApp group</a>\n• <a href=\"https://t.me/urbanforestpark\">Telegram channel</a>\n• <a href=\"https://www.urbanforestpark.com/\">www.urbanforestpark.com</a>",
+  "facebook_text": "🌿 India Green, Forestry, JRF & ESG Jobs\n\n🧭 Your Daily Green Career Mix — 17 Dec 2026\n\nToday's verified picks (6):\n\n1. PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham\n📍 Chennai, Tamil Nadu · Apply by 2026-12-27\n🔗 https://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n2. Finance & Business Operations Intern — International Union for Conservation of Nature (IUCN)\n📍 Centre for Mediterranean Cooperation Malaga Spain · Apply by 2027-01-09\n🔗 https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c\n\n3. Pasante de Recursos Humanos — International Union for Conservation of Nature (IUCN)\n📍 Regional Office for Mexico · Apply by 2027-01-11\n🔗 https://www.urbanforestpark.com/jobs/pasante-de-recursos-humanos-international-union-for-conserva\n\n4. Senior Associate, Global Talent Acquisition — World Resources Institute (WRI)\n📍 Nairobi · Apply by 2027-01-04\n🔗 https://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i\n\n5. Capacity Development Specialist – CIMMYT — CIFOR-ICRAF (Landscape Alliance)\n📍 Kenya · Apply by 2026-12-31\n🔗 https://www.urbanforestpark.com/jobs/capacity-development-specialist-cimmyt-cifor-icraf-landscape\n\n6. Country Finance Manager – Kenya – CIMMYT — CIFOR-ICRAF (Landscape Alliance)\n📍 Kenya · Apply by 2026-12-31\n🔗 https://www.urbanforestpark.com/jobs/country-finance-manager-kenya-cimmyt-cifor-icraf-landscape-a\n\nPlus 4 more verified roles: https://www.urbanforestpark.com/\n💬 WhatsApp: https://chat.whatsapp.com/JJ0ItiNOfvEDCDIENscenw\n📣 Telegram: https://t.me/urbanforestpark\n\n#GreenJobs #EnvironmentalJobs #ForestryJobs #ESGJobs #JRF #GIS #ClimateJobs #Sustainability\n",
   "recent_job_ids": []
 }

@@ -1,38 +1,38 @@
 {
-  "last_updated": "2026-12-16T07:01:23+05:30",
-  "last_updated_ist": "2026-12-16T07:01:23+05:30",
-  "last_pipeline_run_date_ist": "2026-12-16",
-  "active_open_jobs": 8,
+  "last_updated": "2026-12-17T06:54:13+05:30",
+  "last_updated_ist": "2026-12-17T06:54:13+05:30",
+  "last_pipeline_run_date_ist": "2026-12-17",
+  "active_open_jobs": 3,
   "opened_this_week": 0,
-  "passed_this_week": 148,
-  "total_archived_jobs": 414,
+  "passed_this_week": 88,
+  "total_archived_jobs": 419,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
   "by_category": {
     "Internships & Student Traineeships": {
-      "active": 3,
-      "archived": 13
+      "active": 2,
+      "archived": 14
     },
     "Academic, JRF, SRF & PhD Positions": {
       "active": 1,
       "archived": 28
     },
     "GIS, Remote Sensing & Earth Observation": {
-      "active": 1,
-      "archived": 38
+      "active": 0,
+      "archived": 39
     },
     "Research Associate & Project Staff (Contractual)": {
-      "active": 1,
-      "archived": 36
+      "active": 0,
+      "archived": 37
     },
     "ESG, Carbon Markets & Corporate Sustainability": {
-      "active": 1,
-      "archived": 165
+      "active": 0,
+      "archived": 166
     },
     "Fellowships & Leadership Programs": {
-      "active": 1,
-      "archived": 9
+      "active": 0,
+      "archived": 10
     },
     "Conferences, Summits & Events": {
       "active": 0,
@@ -77,29 +77,26 @@
   },
   "by_state": {
     "Tamil Nadu": 2,
-    "Delhi": 1,
-    "Maharashtra": 1,
-    "Sikkim / West Bengal": 1,
-    "West Bengal": 1
+    "Delhi": 1
   },
-  "active_global_jobs": 57,
+  "active_global_jobs": 54,
   "active_global_portals": 12,
-  "total_global_records": 69,
-  "total_archived_global_jobs": 276,
+  "total_global_records": 66,
+  "total_archived_global_jobs": 282,
   "global_jobs_by_region": {
-    "Africa & Middle East": 11,
-    "UN / Multilateral": 4,
-    "Global / Remote": 10,
+    "Africa & Middle East": 12,
+    "Asia-Pacific": 8,
     "Europe": 13,
-    "North America": 7,
-    "Asia-Pacific": 10,
-    "Latin America": 2
+    "Global / Remote": 9,
+    "Latin America": 3,
+    "North America": 6,
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 47,
     "Competition / Award": 1,
-    "Internship": 3,
     "Grant / Funding": 2,
-    "Scholarship": 4
+    "Internship": 4,
+    "Job / Career": 44,
+    "Scholarship": 3
   }
 }
