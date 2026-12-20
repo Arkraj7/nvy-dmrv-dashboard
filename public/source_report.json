@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:44:14",
+  "generated_at": "2026-12-20T01:19:08",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,7 +34,7 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 270,
+      "leads": 215,
       "passed": 0,
       "active": 0
     },
@@ -44,7 +44,7 @@
       "active": 0
     },
     "naukri": {
-      "leads": 81,
+      "leads": 120,
       "passed": 0,
       "active": 0
     },
@@ -74,7 +74,7 @@
       "active": 0
     },
     "freejobalert": {
-      "leads": 2,
+      "leads": 3,
       "passed": 0,
       "active": 0
     },
@@ -85,7 +85,7 @@
     }
   },
   "totals": {
-    "leads": 585,
+    "leads": 570,
     "passed": 0,
     "active": 0
   }
