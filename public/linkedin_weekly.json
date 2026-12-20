@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T07:14:17+05:30",
-  "week_of": "2026-12-19",
+  "generated_at": "2026-12-20T06:49:11+05:30",
+  "week_of": "2026-12-20",
   "window_days": 7,
   "india_window": "most recent verified listings (quiet window)",
   "global_window": "last 7 day(s)",
@@ -17,30 +17,6 @@
     {
       "position": 1,
       "registry": "global",
-      "id": "senior-associate-global-talent-acquisition-world-resources-i",
-      "title": "Senior Associate, Global Talent Acquisition",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Nairobi",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i"
-    },
-    {
-      "position": 2,
-      "registry": "global",
-      "id": "finance-business-operations-intern-international-union-for-c",
-      "title": "Finance & Business Operations Intern",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Centre for Mediterranean Cooperation Malaga Spain",
-      "position_type": "Fellowship / Internship",
-      "opportunity_kind": "Internship",
-      "score": 47.0,
-      "url": "https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c"
-    },
-    {
-      "position": 3,
-      "registry": "global",
       "id": "24276-programme-officer-migration-environment-and-climate-ch",
       "title": "24276 Programme Officer (Migration, Environment, and Climate Change) (P)",
       "organization": "International Organization for Migration",
@@ -51,7 +27,7 @@
       "url": "https://www.urbanforestpark.com/jobs/24276-programme-officer-migration-environment-and-climate-ch"
     },
     {
-      "position": 4,
+      "position": 2,
       "registry": "global",
       "id": "regional-climate-advisor-plan-international-latin-america-an",
       "title": "Regional Climate Advisor",
@@ -63,7 +39,7 @@
       "url": "https://www.urbanforestpark.com/jobs/regional-climate-advisor-plan-international-latin-america-an"
     },
     {
-      "position": 5,
+      "position": 3,
       "registry": "global",
       "id": "property-officer-cifor-icraf-landscape-alliance",
       "title": "Property Officer",
@@ -75,7 +51,7 @@
       "url": "https://www.urbanforestpark.com/jobs/property-officer-cifor-icraf-landscape-alliance"
     },
     {
-      "position": 6,
+      "position": 4,
       "registry": "global",
       "id": "macroeconomist-world-resources-institute-wri",
       "title": "Macroeconomist",
@@ -87,6 +63,30 @@
       "url": "https://www.urbanforestpark.com/jobs/macroeconomist-world-resources-institute-wri"
     },
     {
+      "position": 5,
+      "registry": "global",
+      "id": "impact-manager-world-resources-institute-wri",
+      "title": "Impact Manager",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Addis Ababa",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 42.0,
+      "url": "https://www.urbanforestpark.com/jobs/impact-manager-world-resources-institute-wri"
+    },
+    {
+      "position": 6,
+      "registry": "global",
+      "id": "finance-business-operations-intern-international-union-for-c",
+      "title": "Finance & Business Operations Intern",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "location": "Centre for Mediterranean Cooperation Malaga Spain",
+      "position_type": "Fellowship / Internship",
+      "opportunity_kind": "Internship",
+      "score": 39.0,
+      "url": "https://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c"
+    },
+    {
       "position": 7,
       "registry": "global",
       "id": "research-on-the-intersection-of-climate-change-conflict-and",
@@ -95,7 +95,7 @@
       "location": "Remote",
       "position_type": "Full-Time Corporate / NGO",
       "opportunity_kind": "Competition / Award",
-      "score": 38.0,
+      "score": 30.0,
       "url": "https://www.urbanforestpark.com/jobs/research-on-the-intersection-of-climate-change-conflict-and"
     },
     {
@@ -135,5 +135,5 @@
       "url": "https://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha"
     }
   ],
-  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (3 India + 7 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Senior Associate, Global Talent Acquisition — World Resources Institute (WRI) (Nairobi | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/senior-associate-global-talent-acquisition-world-resources-i\n\n2. [GLOBAL] Finance & Business Operations Intern — International Union for Conservation of Nature (IUCN) (Centre for Mediterranean Cooperation Malaga Spain | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c\n\n3. [GLOBAL] 24276 Programme Officer (Migration, Environment, and Climate Change) (P) — International Organization for Migration (Madagascar | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/24276-programme-officer-migration-environment-and-climate-ch\n\n4. [GLOBAL] Regional Climate Advisor — Plan International Latin America and the Caribbean (Remote | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/regional-climate-advisor-plan-international-latin-america-an\n\n5. [GLOBAL] Property Officer — CIFOR-ICRAF (Landscape Alliance) (Indonesia | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/property-officer-cifor-icraf-landscape-alliance\n\n6. [GLOBAL] Macroeconomist — World Resources Institute (WRI) (Addis Ababa | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/macroeconomist-world-resources-institute-wri\n\n7. [GLOBAL] Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens — Oxfam (Remote | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/research-on-the-intersection-of-climate-change-conflict-and\n\n8. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n9. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (3 India + 7 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] 24276 Programme Officer (Migration, Environment, and Climate Change) (P) — International Organization for Migration (Madagascar | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/24276-programme-officer-migration-environment-and-climate-ch\n\n2. [GLOBAL] Regional Climate Advisor — Plan International Latin America and the Caribbean (Remote | Young Professional / Consultant (Contractual))\nhttps://www.urbanforestpark.com/jobs/regional-climate-advisor-plan-international-latin-america-an\n\n3. [GLOBAL] Property Officer — CIFOR-ICRAF (Landscape Alliance) (Indonesia | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/property-officer-cifor-icraf-landscape-alliance\n\n4. [GLOBAL] Macroeconomist — World Resources Institute (WRI) (Addis Ababa | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/macroeconomist-world-resources-institute-wri\n\n5. [GLOBAL] Impact Manager — World Resources Institute (WRI) (Addis Ababa | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/impact-manager-world-resources-institute-wri\n\n6. [GLOBAL] Finance & Business Operations Intern — International Union for Conservation of Nature (IUCN) (Centre for Mediterranean Cooperation Malaga Spain | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/finance-business-operations-intern-international-union-for-c\n\n7. [GLOBAL] Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens — Oxfam (Remote | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/research-on-the-intersection-of-climate-change-conflict-and\n\n8. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n9. [INDIA] PhD Position in Renewable Energy and Sustainable Thermal Technologies — Amrita Vishwa Vidyapeetham (Chennai, Tamil Nadu | PhD / Doctoral Fellowship)\nhttps://www.urbanforestpark.com/jobs/phd-renewable-energy-amrita-vishwa-vidyapeetham\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
