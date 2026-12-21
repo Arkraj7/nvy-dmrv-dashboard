@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T07:51:31+05:30",
-  "last_updated_ist": "2026-12-21T07:51:31+05:30",
+  "last_updated": "2026-12-21T07:51:35+05:30",
+  "last_updated_ist": "2026-12-21T07:51:35+05:30",
   "last_pipeline_run_date_ist": "2026-12-21",
   "active_open_jobs": 3,
   "opened_this_week": 0,
@@ -84,19 +84,19 @@
   "total_global_records": 64,
   "total_archived_global_jobs": 291,
   "global_jobs_by_region": {
-    "Africa & Middle East": 13,
     "Asia-Pacific": 7,
-    "Europe": 13,
+    "Africa & Middle East": 13,
+    "UN / Multilateral": 4,
     "Global / Remote": 7,
     "Latin America": 2,
-    "North America": 6,
-    "UN / Multilateral": 4
+    "Europe": 13,
+    "North America": 6
   },
   "global_jobs_by_kind": {
+    "Job / Career": 42,
+    "Internship": 4,
     "Competition / Award": 1,
     "Grant / Funding": 2,
-    "Internship": 4,
-    "Job / Career": 42,
     "Scholarship": 3
   }
 }
