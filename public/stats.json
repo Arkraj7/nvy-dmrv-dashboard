@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-21T08:11:10+05:30",
-  "last_updated_ist": "2026-12-21T08:11:10+05:30",
-  "last_pipeline_run_date_ist": "2026-12-21",
+  "last_updated": "2026-12-22T07:19:51+05:30",
+  "last_updated_ist": "2026-12-22T07:19:51+05:30",
+  "last_pipeline_run_date_ist": "2026-12-22",
   "active_open_jobs": 3,
   "opened_this_week": 0,
-  "passed_this_week": 7,
+  "passed_this_week": 6,
   "total_archived_jobs": 419,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
@@ -82,21 +82,21 @@
   "active_global_jobs": 52,
   "active_global_portals": 12,
   "total_global_records": 64,
-  "total_archived_global_jobs": 291,
+  "total_archived_global_jobs": 292,
   "global_jobs_by_region": {
-    "Asia-Pacific": 7,
     "Africa & Middle East": 13,
-    "UN / Multilateral": 4,
+    "Asia-Pacific": 7,
+    "Europe": 13,
     "Global / Remote": 7,
     "Latin America": 2,
-    "Europe": 13,
-    "North America": 6
+    "North America": 6,
+    "UN / Multilateral": 4
   },
   "global_jobs_by_kind": {
-    "Job / Career": 42,
-    "Internship": 4,
     "Competition / Award": 1,
     "Grant / Funding": 2,
+    "Internship": 4,
+    "Job / Career": 42,
     "Scholarship": 3
   }
 }
