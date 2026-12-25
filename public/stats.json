@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-24T07:32:57+05:30",
-  "last_updated_ist": "2026-12-24T07:32:57+05:30",
-  "last_pipeline_run_date_ist": "2026-12-24",
+  "last_updated": "2026-12-25T07:20:22+05:30",
+  "last_updated_ist": "2026-12-25T07:20:22+05:30",
+  "last_pipeline_run_date_ist": "2026-12-25",
   "active_open_jobs": 3,
   "opened_this_week": 0,
-  "passed_this_week": 5,
+  "passed_this_week": 0,
   "total_archived_jobs": 419,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
@@ -79,23 +79,23 @@
     "Tamil Nadu": 2,
     "Delhi": 1
   },
-  "active_global_jobs": 53,
+  "active_global_jobs": 52,
   "active_global_portals": 12,
-  "total_global_records": 65,
-  "total_archived_global_jobs": 299,
+  "total_global_records": 64,
+  "total_archived_global_jobs": 300,
   "global_jobs_by_region": {
     "Africa & Middle East": 12,
-    "Asia-Pacific": 13,
-    "Latin America": 3,
-    "UN / Multilateral": 4,
-    "Global / Remote": 6,
+    "Asia-Pacific": 12,
     "Europe": 11,
-    "North America": 4
+    "Global / Remote": 6,
+    "Latin America": 3,
+    "North America": 4,
+    "UN / Multilateral": 4
   },
   "global_jobs_by_kind": {
-    "Job / Career": 44,
-    "Internship": 4,
     "Grant / Funding": 2,
+    "Internship": 4,
+    "Job / Career": 43,
     "Scholarship": 3
   }
 }
