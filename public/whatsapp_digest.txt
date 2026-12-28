@@ -4,7 +4,20 @@
 
 *🎓 JRF, Forestry, GIS & ESG Daily Alert — 28 Dec 2026*
 
+<<<<<<< Updated upstream
 1. 📌 *Data and Platform Manager*
+=======
+1. 🆕 *Monitoring & Evaluation Officer*
+🏛️ *Organization:* International Union for Conservation of Nature (IUCN)
+📍 *Location:* Maldives Project Office Malé Maldives
+🎓 *Eligibility:* • Competencies • Strong analytical skills of quantitative and qualitative data, including proficiency in data management and analysis tools. • Ability to synthesise complex monitoring data into clear, actionable insights. • High level of integrity, professionalism, and commitment to results-based management and continuous learning. • Excellent organisational skills and attentio
+💰 *Fellowship/Pay:* Not disclosed - see official portal
+🕒 *Apply before:* 2027-01-08
+
+🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/monitoring-evaluation-officer-international-union-for-conser
+
+2. 📌 *Data and Platform Manager*
+>>>>>>> Stashed changes
 🏛️ *Organization:* International Union for Conservation of Nature (IUCN)
 📍 *Location:* Sri Lanka Country Office Colombo Sri Lanka
 🎓 *Eligibility:* and user stories. Define monthly work orders for the external consultants 4- AI Functionality • Contribute to development of AI standards and techniques where appropriate. Define evaluation metrics and quality assurance processes for AI supported functions. • Collaborate with scientists and developers to design safe and transparent AI features. • Monitor developments in AI tech
@@ -76,7 +89,11 @@
 
 🔗 *Full Details & Apply:* https://www.urbanforestpark.com/jobs/waste-data-digitalization-and-interoperability-coordinator-w
 
+<<<<<<< Updated upstream
 9. ⏳ *Climate Resilience Technical Expert*
+=======
+10. ⏳ *Climate Resilience Technical Expert*
+>>>>>>> Stashed changes
 🏛️ *Organization:* Save the Children
 📍 *Location:* Thailand
 🎓 *Eligibility:* A relevant university degree and demonstrated professional experience in the field; see the official vacancy notice for exact requirements.
