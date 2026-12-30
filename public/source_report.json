@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:26:38",
+  "generated_at": "2026-12-30T00:53:56",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,22 +34,17 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 263,
+      "leads": 250,
       "passed": 0,
       "active": 0
     },
     "official-page": {
-      "leads": 167,
+      "leads": 153,
       "passed": 0,
       "active": 0
     },
     "naukri": {
-      "leads": 50,
-      "passed": 0,
-      "active": 0
-    },
-    "portal:agrijob": {
-      "leads": 20,
+      "leads": 101,
       "passed": 0,
       "active": 0
     },
@@ -63,8 +58,13 @@
       "passed": 0,
       "active": 0
     },
+    "portal:agrijob": {
+      "leads": 14,
+      "passed": 0,
+      "active": 0
+    },
     "google-news": {
-      "leads": 6,
+      "leads": 8,
       "passed": 0,
       "active": 0
     },
@@ -73,8 +73,13 @@
       "passed": 0,
       "active": 0
     },
-    "freejobalert": {
+    "indeed": {
       "leads": 3,
+      "passed": 0,
+      "active": 0
+    },
+    "freejobalert": {
+      "leads": 2,
       "passed": 0,
       "active": 0
     },
@@ -82,15 +87,10 @@
       "leads": 2,
       "passed": 0,
       "active": 0
-    },
-    "indeed": {
-      "leads": 1,
-      "passed": 0,
-      "active": 0
     }
   },
   "totals": {
-    "leads": 555,
+    "leads": 576,
     "passed": 0,
     "active": 0
   }
