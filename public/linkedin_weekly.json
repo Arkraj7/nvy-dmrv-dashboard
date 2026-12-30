@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T07:56:41+05:30",
-  "week_of": "2026-12-29",
+  "generated_at": "2026-12-30T06:24:00+05:30",
+  "week_of": "2026-12-30",
   "window_days": 7,
   "india_window": "most recent verified listings (quiet window)",
   "global_window": "last 7 day(s)",
@@ -17,6 +17,18 @@
     {
       "position": 1,
       "registry": "global",
+      "id": "especialista-en-energ-a-world-resources-institute-wri",
+      "title": "Especialista en Energía",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Bogota",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 50.0,
+      "url": "https://www.urbanforestpark.com/jobs/especialista-en-energ-a-world-resources-institute-wri"
+    },
+    {
+      "position": 2,
+      "registry": "global",
       "id": "governance-portfolio-specialist-world-resources-institute-wr",
       "title": "Governance & Portfolio Specialist",
       "organization": "World Resources Institute (WRI)",
@@ -27,7 +39,43 @@
       "url": "https://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr"
     },
     {
-      "position": 2,
+      "position": 3,
+      "registry": "global",
+      "id": "climate-assessment-specialist-for-east-africa-based-in-nairo",
+      "title": "Climate Assessment Specialist for East Africa, based in Nairobi",
+      "organization": "IMPACT Initiatives",
+      "location": "Kenya",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 42.0,
+      "url": "https://www.urbanforestpark.com/jobs/climate-assessment-specialist-for-east-africa-based-in-nairo"
+    },
+    {
+      "position": 4,
+      "registry": "global",
+      "id": "program-operations-manager-world-resources-institute-wri",
+      "title": "Program Operations Manager",
+      "organization": "World Resources Institute (WRI)",
+      "location": "Jakarta",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 34.0,
+      "url": "https://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri"
+    },
+    {
+      "position": 5,
+      "registry": "global",
+      "id": "data-and-platform-manager-international-union-for-conservati",
+      "title": "Data and Platform Manager",
+      "organization": "International Union for Conservation of Nature (IUCN)",
+      "location": "Sri Lanka Country Office Colombo Sri Lanka",
+      "position_type": "Full-Time Corporate / NGO",
+      "opportunity_kind": "Job / Career",
+      "score": 34.0,
+      "url": "https://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati"
+    },
+    {
+      "position": 6,
       "registry": "global",
       "id": "waste-data-digitalization-and-interoperability-coordinator-w",
       "title": "Waste Data Digitalization and Interoperability Coordinator",
@@ -39,7 +87,7 @@
       "url": "https://www.urbanforestpark.com/jobs/waste-data-digitalization-and-interoperability-coordinator-w"
     },
     {
-      "position": 3,
+      "position": 7,
       "registry": "global",
       "id": "strategic-partnership-coordinator-international-union-for-co",
       "title": "Strategic Partnership Coordinator",
@@ -51,7 +99,7 @@
       "url": "https://www.urbanforestpark.com/jobs/strategic-partnership-coordinator-international-union-for-co"
     },
     {
-      "position": 4,
+      "position": 8,
       "registry": "global",
       "id": "senior-coordinator-environmental-law-and-governance-internat",
       "title": "Senior Coordinator, Environmental Law and Governance",
@@ -61,54 +109,6 @@
       "opportunity_kind": "Job / Career",
       "score": 34.0,
       "url": "https://www.urbanforestpark.com/jobs/senior-coordinator-environmental-law-and-governance-internat"
-    },
-    {
-      "position": 5,
-      "registry": "global",
-      "id": "regional-finance-manager-international-union-for-conservatio",
-      "title": "Regional Finance Manager",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Oceania Regional Office Suva Fiji Oceania Regional Office",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 34.0,
-      "url": "https://www.urbanforestpark.com/jobs/regional-finance-manager-international-union-for-conservatio"
-    },
-    {
-      "position": 6,
-      "registry": "global",
-      "id": "programme-manager-land-systems-restefs-project-uganda-intern",
-      "title": "Programme Manager, Land Systems/RESTEFS Project, Uganda",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Uganda Country Office Kampala Uganda",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 32.0,
-      "url": "https://www.urbanforestpark.com/jobs/programme-manager-land-systems-restefs-project-uganda-intern"
-    },
-    {
-      "position": 7,
-      "registry": "global",
-      "id": "program-operations-manager-world-resources-institute-wri",
-      "title": "Program Operations Manager",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Jakarta",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 32.0,
-      "url": "https://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri"
-    },
-    {
-      "position": 8,
-      "registry": "global",
-      "id": "data-and-platform-manager-international-union-for-conservati",
-      "title": "Data and Platform Manager",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Sri Lanka Country Office Colombo Sri Lanka",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 32.0,
-      "url": "https://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati"
     },
     {
       "position": 9,
@@ -135,5 +135,5 @@
       "url": "https://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha"
     }
   ],
-  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Governance & Portfolio Specialist — World Resources Institute (WRI) (London | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr\n\n2. [GLOBAL] Waste Data Digitalization and Interoperability Coordinator — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/waste-data-digitalization-and-interoperability-coordinator-w\n\n3. [GLOBAL] Strategic Partnership Coordinator — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/strategic-partnership-coordinator-international-union-for-co\n\n4. [GLOBAL] Senior Coordinator, Environmental Law and Governance — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/senior-coordinator-environmental-law-and-governance-internat\n\n5. [GLOBAL] Regional Finance Manager — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/regional-finance-manager-international-union-for-conservatio\n\n6. [GLOBAL] Programme Manager, Land Systems/RESTEFS Project, Uganda — International Union for Conservation of Nature (IUCN) (Uganda Country Office Kampala Uganda | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-manager-land-systems-restefs-project-uganda-intern\n\n7. [GLOBAL] Program Operations Manager — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri\n\n8. [GLOBAL] Data and Platform Manager — International Union for Conservation of Nature (IUCN) (Sri Lanka Country Office Colombo Sri Lanka | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati\n\n9. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 10 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 8 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Especialista en Energía — World Resources Institute (WRI) (Bogota | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/especialista-en-energ-a-world-resources-institute-wri\n\n2. [GLOBAL] Governance & Portfolio Specialist — World Resources Institute (WRI) (London | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr\n\n3. [GLOBAL] Climate Assessment Specialist for East Africa, based in Nairobi — IMPACT Initiatives (Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/climate-assessment-specialist-for-east-africa-based-in-nairo\n\n4. [GLOBAL] Program Operations Manager — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri\n\n5. [GLOBAL] Data and Platform Manager — International Union for Conservation of Nature (IUCN) (Sri Lanka Country Office Colombo Sri Lanka | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati\n\n6. [GLOBAL] Waste Data Digitalization and Interoperability Coordinator — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/waste-data-digitalization-and-interoperability-coordinator-w\n\n7. [GLOBAL] Strategic Partnership Coordinator — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/strategic-partnership-coordinator-international-union-for-co\n\n8. [GLOBAL] Senior Coordinator, Environmental Law and Governance — International Union for Conservation of Nature (IUCN) (Oceania Regional Office Suva Fiji Oceania Regional Office | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/senior-coordinator-environmental-law-and-governance-internat\n\n9. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n10. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
