@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:53:56",
+  "generated_at": "2026-12-31T01:39:35",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,17 +34,22 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 250,
+      "leads": 244,
       "passed": 0,
       "active": 0
     },
     "official-page": {
-      "leads": 153,
+      "leads": 168,
       "passed": 0,
       "active": 0
     },
     "naukri": {
       "leads": 101,
+      "passed": 0,
+      "active": 0
+    },
+    "portal:agrijob": {
+      "leads": 20,
       "passed": 0,
       "active": 0
     },
@@ -54,22 +59,17 @@
       "active": 0
     },
     "portal:indiabioscience": {
-      "leads": 19,
-      "passed": 0,
-      "active": 0
-    },
-    "portal:agrijob": {
-      "leads": 14,
+      "leads": 18,
       "passed": 0,
       "active": 0
     },
     "google-news": {
-      "leads": 8,
+      "leads": 5,
       "passed": 0,
       "active": 0
     },
     "reliefweb-rss": {
-      "leads": 5,
+      "leads": 4,
       "passed": 0,
       "active": 0
     },
@@ -90,7 +90,7 @@
     }
   },
   "totals": {
-    "leads": 576,
+    "leads": 586,
     "passed": 0,
     "active": 0
   }
