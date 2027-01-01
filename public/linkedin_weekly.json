@@ -1,45 +1,21 @@
 {
-  "generated_at": "2026-12-31T07:09:39+05:30",
-  "week_of": "2026-12-31",
+  "generated_at": "2027-01-01T07:17:01+05:30",
+  "week_of": "2027-01-01",
   "window_days": 7,
   "india_window": "most recent verified listings (quiet window)",
   "global_window": "last 7 day(s)",
   "subject": "Ready to Post: Your Weekly LinkedIn Top 10 Opportunities Roundup",
-  "hook": "🌱 Top 8 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 6 Global), verified with direct application links:",
+  "hook": "🌱 Top 2 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (0 India + 2 Global), verified with direct application links:",
   "cta": "Apply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark",
   "hashtags": "#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark",
   "counts": {
-    "total": 8,
-    "india": 2,
-    "global": 6
+    "total": 2,
+    "india": 0,
+    "global": 2
   },
   "items": [
     {
       "position": 1,
-      "registry": "global",
-      "id": "especialista-en-energ-a-world-resources-institute-wri",
-      "title": "Especialista en Energía",
-      "organization": "World Resources Institute (WRI)",
-      "location": "Bogota",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 50.0,
-      "url": "https://www.urbanforestpark.com/jobs/especialista-en-energ-a-world-resources-institute-wri"
-    },
-    {
-      "position": 2,
-      "registry": "global",
-      "id": "governance-portfolio-specialist-world-resources-institute-wr",
-      "title": "Governance & Portfolio Specialist",
-      "organization": "World Resources Institute (WRI)",
-      "location": "London",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 48.0,
-      "url": "https://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr"
-    },
-    {
-      "position": 3,
       "registry": "global",
       "id": "climate-assessment-specialist-for-east-africa-based-in-nairo",
       "title": "Climate Assessment Specialist for East Africa, based in Nairobi",
@@ -51,65 +27,17 @@
       "url": "https://www.urbanforestpark.com/jobs/climate-assessment-specialist-for-east-africa-based-in-nairo"
     },
     {
-      "position": 4,
+      "position": 2,
       "registry": "global",
-      "id": "program-operations-manager-world-resources-institute-wri",
-      "title": "Program Operations Manager",
+      "id": "governance-portfolio-specialist-world-resources-institute-wr",
+      "title": "Governance & Portfolio Specialist",
       "organization": "World Resources Institute (WRI)",
-      "location": "Jakarta",
+      "location": "London",
       "position_type": "Full-Time Corporate / NGO",
       "opportunity_kind": "Job / Career",
-      "score": 34.0,
-      "url": "https://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri"
-    },
-    {
-      "position": 5,
-      "registry": "global",
-      "id": "data-and-platform-manager-international-union-for-conservati",
-      "title": "Data and Platform Manager",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Sri Lanka Country Office Colombo Sri Lanka",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 34.0,
-      "url": "https://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati"
-    },
-    {
-      "position": 6,
-      "registry": "global",
-      "id": "programme-manager-land-systems-restefs-project-uganda-intern",
-      "title": "Programme Manager, Land Systems/RESTEFS Project, Uganda",
-      "organization": "International Union for Conservation of Nature (IUCN)",
-      "location": "Uganda Country Office Kampala Uganda",
-      "position_type": "Full-Time Corporate / NGO",
-      "opportunity_kind": "Job / Career",
-      "score": 32.0,
-      "url": "https://www.urbanforestpark.com/jobs/programme-manager-land-systems-restefs-project-uganda-intern"
-    },
-    {
-      "position": 7,
-      "registry": "india",
-      "id": "moefcc-internship-scheme-2027",
-      "title": "MoEFCC Internship Scheme 2027",
-      "organization": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
-      "location": "New Delhi, Delhi",
-      "position_type": "Fellowship / Internship",
-      "opportunity_kind": "Job / Career",
-      "score": 23.0,
-      "url": "https://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027"
-    },
-    {
-      "position": 8,
-      "registry": "india",
-      "id": "field-survey-plantation-monitoring-intern-varaha",
-      "title": "Field Survey & Plantation Monitoring Intern",
-      "organization": "Varaha",
-      "location": "Tamil Nadu (Field-based), Tamil Nadu",
-      "position_type": "Fellowship / Internship",
-      "opportunity_kind": "Internship",
-      "score": 12.0,
-      "url": "https://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha"
+      "score": 40.0,
+      "url": "https://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr"
     }
   ],
-  "post_text": "🌱 Top 8 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (2 India + 6 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Especialista en Energía — World Resources Institute (WRI) (Bogota | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/especialista-en-energ-a-world-resources-institute-wri\n\n2. [GLOBAL] Governance & Portfolio Specialist — World Resources Institute (WRI) (London | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr\n\n3. [GLOBAL] Climate Assessment Specialist for East Africa, based in Nairobi — IMPACT Initiatives (Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/climate-assessment-specialist-for-east-africa-based-in-nairo\n\n4. [GLOBAL] Program Operations Manager — World Resources Institute (WRI) (Jakarta | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/program-operations-manager-world-resources-institute-wri\n\n5. [GLOBAL] Data and Platform Manager — International Union for Conservation of Nature (IUCN) (Sri Lanka Country Office Colombo Sri Lanka | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/data-and-platform-manager-international-union-for-conservati\n\n6. [GLOBAL] Programme Manager, Land Systems/RESTEFS Project, Uganda — International Union for Conservation of Nature (IUCN) (Uganda Country Office Kampala Uganda | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/programme-manager-land-systems-restefs-project-uganda-intern\n\n7. [INDIA] MoEFCC Internship Scheme 2027 — Ministry of Environment, Forest and Climate Change (MoEFCC) (New Delhi, Delhi | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/moefcc-internship-scheme-2027\n\n8. [INDIA] Field Survey & Plantation Monitoring Intern — Varaha (Tamil Nadu (Field-based), Tamil Nadu | Fellowship / Internship)\nhttps://www.urbanforestpark.com/jobs/field-survey-plantation-monitoring-intern-varaha\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
+  "post_text": "🌱 Top 2 green opportunities this week — climate, forestry, ESG, geospatial & sustainability (0 India + 2 Global), verified with direct application links:\n🇮🇳 India Jobs · 🌍 Global Opportunities\n\n1. [GLOBAL] Climate Assessment Specialist for East Africa, based in Nairobi — IMPACT Initiatives (Kenya | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/climate-assessment-specialist-for-east-africa-based-in-nairo\n\n2. [GLOBAL] Governance & Portfolio Specialist — World Resources Institute (WRI) (London | Full-Time Corporate / NGO)\nhttps://www.urbanforestpark.com/jobs/governance-portfolio-specialist-world-resources-institute-wr\n\nApply directly through the official portals — every listing links straight to the source (no fees).\nFull registry · daily alerts · Global opportunities hub: https://www.urbanforestpark.com/\nTelegram: https://t.me/urbanforestpark\n\n#ClimateJobs #Forestry #ESG #Sustainability #JRF #Fellowships #GreenJobsIndia #GIS #UrbanForestPark\n"
 }
