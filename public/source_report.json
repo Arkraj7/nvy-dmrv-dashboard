@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:39:35",
+  "generated_at": "2027-01-01T01:46:57",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,17 +34,17 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 244,
+      "leads": 200,
       "passed": 0,
       "active": 0
     },
     "official-page": {
-      "leads": 168,
+      "leads": 169,
       "passed": 0,
       "active": 0
     },
     "naukri": {
-      "leads": 101,
+      "leads": 117,
       "passed": 0,
       "active": 0
     },
@@ -59,12 +59,12 @@
       "active": 0
     },
     "portal:indiabioscience": {
-      "leads": 18,
+      "leads": 17,
       "passed": 0,
       "active": 0
     },
     "google-news": {
-      "leads": 5,
+      "leads": 4,
       "passed": 0,
       "active": 0
     },
@@ -90,7 +90,7 @@
     }
   },
   "totals": {
-    "leads": 586,
+    "leads": 557,
     "passed": 0,
     "active": 0
   }

@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-31T07:09:40+05:30",
-  "last_updated_ist": "2026-12-31T07:09:40+05:30",
-  "last_pipeline_run_date_ist": "2026-12-31",
-  "active_open_jobs": 2,
+  "last_updated": "2027-01-01T07:16:57+05:30",
+  "last_updated_ist": "2027-01-01T07:16:57+05:30",
+  "last_pipeline_run_date_ist": "2027-01-01",
+  "active_open_jobs": 0,
   "opened_this_week": 0,
-  "passed_this_week": 1,
-  "total_archived_jobs": 420,
+  "passed_this_week": 3,
+  "total_archived_jobs": 422,
   "total_historical_indexed": 422,
   "last_telegram_broadcast_date": null,
   "recent_telegram_job_ids": [],
   "by_category": {
     "Internships & Student Traineeships": {
-      "active": 2,
-      "archived": 14
+      "active": 0,
+      "archived": 16
     },
     "Academic, JRF, SRF & PhD Positions": {
       "active": 0,
@@ -75,27 +75,24 @@
       "archived": 1
     }
   },
-  "by_state": {
-    "Delhi": 1,
-    "Tamil Nadu": 1
-  },
-  "active_global_jobs": 54,
+  "by_state": {},
+  "active_global_jobs": 46,
   "active_global_portals": 12,
-  "total_global_records": 66,
-  "total_archived_global_jobs": 301,
+  "total_global_records": 58,
+  "total_archived_global_jobs": 309,
   "global_jobs_by_region": {
-    "Latin America": 4,
-    "Africa & Middle East": 13,
-    "Europe": 12,
+    "Africa & Middle East": 7,
     "Asia-Pacific": 11,
-    "UN / Multilateral": 4,
+    "Europe": 12,
     "Global / Remote": 6,
-    "North America": 4
+    "Latin America": 3,
+    "North America": 4,
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 45,
-    "Internship": 4,
     "Grant / Funding": 2,
+    "Internship": 4,
+    "Job / Career": 37,
     "Scholarship": 3
   }
 }
