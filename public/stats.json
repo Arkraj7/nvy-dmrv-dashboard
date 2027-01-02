@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T07:17:02+05:30",
-  "last_updated_ist": "2027-01-01T07:17:02+05:30",
-  "last_pipeline_run_date_ist": "2027-01-01",
+  "last_updated": "2027-01-02T06:32:23+05:30",
+  "last_updated_ist": "2027-01-02T06:32:23+05:30",
+  "last_pipeline_run_date_ist": "2027-01-02",
   "active_open_jobs": 0,
   "opened_this_week": 0,
   "passed_this_week": 3,
@@ -76,23 +76,23 @@
     }
   },
   "by_state": {},
-  "active_global_jobs": 46,
+  "active_global_jobs": 44,
   "active_global_portals": 12,
-  "total_global_records": 58,
-  "total_archived_global_jobs": 309,
+  "total_global_records": 56,
+  "total_archived_global_jobs": 311,
   "global_jobs_by_region": {
     "Africa & Middle East": 7,
-    "Europe": 12,
     "Asia-Pacific": 11,
-    "Latin America": 3,
+    "Europe": 11,
     "Global / Remote": 6,
-    "UN / Multilateral": 3,
-    "North America": 4
+    "Latin America": 3,
+    "North America": 3,
+    "UN / Multilateral": 3
   },
   "global_jobs_by_kind": {
-    "Job / Career": 37,
-    "Internship": 4,
     "Grant / Funding": 2,
-    "Scholarship": 3
+    "Internship": 4,
+    "Job / Career": 36,
+    "Scholarship": 2
   }
 }

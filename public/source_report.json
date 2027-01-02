@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:46:57",
+  "generated_at": "2027-01-02T01:02:23",
   "policy_version": 2,
   "limits": {
     "jobspy_results_per_query": {
@@ -34,17 +34,17 @@
   "state_queries": 15,
   "sources": {
     "linkedin": {
-      "leads": 200,
+      "leads": 170,
       "passed": 0,
       "active": 0
     },
     "official-page": {
-      "leads": 169,
+      "leads": 167,
       "passed": 0,
       "active": 0
     },
     "naukri": {
-      "leads": 117,
+      "leads": 132,
       "passed": 0,
       "active": 0
     },
@@ -59,7 +59,7 @@
       "active": 0
     },
     "portal:indiabioscience": {
-      "leads": 17,
+      "leads": 15,
       "passed": 0,
       "active": 0
     },
@@ -73,24 +73,24 @@
       "passed": 0,
       "active": 0
     },
-    "indeed": {
-      "leads": 3,
+    "portal:wri-india": {
+      "leads": 2,
       "passed": 0,
       "active": 0
     },
     "freejobalert": {
-      "leads": 2,
+      "leads": 1,
       "passed": 0,
       "active": 0
     },
-    "portal:wri-india": {
-      "leads": 2,
+    "indeed": {
+      "leads": 1,
       "passed": 0,
       "active": 0
     }
   },
   "totals": {
-    "leads": 557,
+    "leads": 535,
     "passed": 0,
     "active": 0
   }
